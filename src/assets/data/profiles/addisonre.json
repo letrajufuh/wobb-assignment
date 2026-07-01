@@ -23,12 +23,103 @@
       "engagement_rate": 0.002733450832870927,
       "avg_likes": 199055,
       "avg_comments": 7962,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "addisonre_post_1",
+          "image": "https://picsum.photos/seed/addisonre0/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre0/800/800",
+          "text": "new @item.beauty drop 💄",
+          "stat": {
+            "likes": 220019,
+            "comments": 9706
+          }
+        },
+        {
+          "post_id": "addisonre_post_2",
+          "image": "https://picsum.photos/seed/addisonre1/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre1/800/800",
+          "text": "dance break 💃",
+          "stat": {
+            "likes": 175183,
+            "comments": 7127
+          }
+        },
+        {
+          "post_id": "addisonre_post_3",
+          "image": "https://picsum.photos/seed/addisonre2/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre2/800/800",
+          "text": "grateful 🤍",
+          "stat": {
+            "likes": 250343,
+            "comments": 9378
+          }
+        },
+        {
+          "post_id": "addisonre_post_4",
+          "image": "https://picsum.photos/seed/addisonre3/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre3/800/800",
+          "text": "AD | @american_eagle 👖",
+          "stat": {
+            "likes": 154658,
+            "comments": 6943
+          }
+        },
+        {
+          "post_id": "addisonre_post_5",
+          "image": "https://picsum.photos/seed/addisonre4/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre4/800/800",
+          "text": "behind the scenes 📸",
+          "stat": {
+            "likes": 263424,
+            "comments": 6746
+          }
+        },
+        {
+          "post_id": "addisonre_post_6",
+          "image": "https://picsum.photos/seed/addisonre5/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre5/800/800",
+          "text": "besties 🫶",
+          "stat": {
+            "likes": 180790,
+            "comments": 10285
+          }
+        },
+        {
+          "post_id": "addisonre_post_7",
+          "image": "https://picsum.photos/seed/addisonre6/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre6/800/800",
+          "text": "vibe check ✨",
+          "stat": {
+            "likes": 172019,
+            "comments": 8603
+          }
+        },
+        {
+          "post_id": "addisonre_post_8",
+          "image": "https://picsum.photos/seed/addisonre7/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre7/800/800",
+          "text": "new music 🎵",
+          "stat": {
+            "likes": 163554,
+            "comments": 6080
+          }
+        },
+        {
+          "post_id": "addisonre_post_9",
+          "image": "https://picsum.photos/seed/addisonre8/800/800",
+          "thumbnail": "https://picsum.photos/seed/addisonre8/800/800",
+          "text": "thank u all 🤍",
+          "stat": {
+            "likes": 175289,
+            "comments": 8638
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.809,
+        "audience_credibility": 0.849,
         "audience_genders": [
           {
             "code": "MALE",

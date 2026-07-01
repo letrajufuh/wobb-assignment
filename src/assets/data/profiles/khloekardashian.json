@@ -23,12 +23,103 @@
       "engagement_rate": 0.0004035100573594833,
       "avg_likes": 101233,
       "avg_comments": 4049,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "khloekardashian_post_1",
+          "image": "https://picsum.photos/seed/khloekardashian0/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian0/800/800",
+          "text": "GOOD AMERICAN 💪",
+          "stat": {
+            "likes": 118769,
+            "comments": 3556
+          }
+        },
+        {
+          "post_id": "khloekardashian_post_2",
+          "image": "https://picsum.photos/seed/khloekardashian1/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian1/800/800",
+          "text": "true thompsons 🤍",
+          "stat": {
+            "likes": 141323,
+            "comments": 3565
+          }
+        },
+        {
+          "post_id": "khloekardashian_post_3",
+          "image": "https://picsum.photos/seed/khloekardashian2/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian2/800/800",
+          "text": "workout mode 🏋️",
+          "stat": {
+            "likes": 82612,
+            "comments": 3106
+          }
+        },
+        {
+          "post_id": "khloekardashian_post_4",
+          "image": "https://picsum.photos/seed/khloekardashian3/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian3/800/800",
+          "text": "grateful 💕",
+          "stat": {
+            "likes": 138729,
+            "comments": 3514
+          }
+        },
+        {
+          "post_id": "khloekardashian_post_5",
+          "image": "https://picsum.photos/seed/khloekardashian4/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian4/800/800",
+          "text": "mom life is the best life",
+          "stat": {
+            "likes": 125292,
+            "comments": 3845
+          }
+        },
+        {
+          "post_id": "khloekardashian_post_6",
+          "image": "https://picsum.photos/seed/khloekardashian5/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian5/800/800",
+          "text": "GYM TIME 💪",
+          "stat": {
+            "likes": 85246,
+            "comments": 3801
+          }
+        },
+        {
+          "post_id": "khloekardashian_post_7",
+          "image": "https://picsum.photos/seed/khloekardashian6/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian6/800/800",
+          "text": "healthy is the new fabulous",
+          "stat": {
+            "likes": 72417,
+            "comments": 5258
+          }
+        },
+        {
+          "post_id": "khloekardashian_post_8",
+          "image": "https://picsum.photos/seed/khloekardashian7/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian7/800/800",
+          "text": "true 🤍",
+          "stat": {
+            "likes": 106627,
+            "comments": 4324
+          }
+        },
+        {
+          "post_id": "khloekardashian_post_9",
+          "image": "https://picsum.photos/seed/khloekardashian8/800/800",
+          "thumbnail": "https://picsum.photos/seed/khloekardashian8/800/800",
+          "text": "good vibes only ✨",
+          "stat": {
+            "likes": 65073,
+            "comments": 4574
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.721,
+        "audience_credibility": 0.853,
         "audience_genders": [
           {
             "code": "MALE",

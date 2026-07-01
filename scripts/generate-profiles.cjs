@@ -132,7 +132,65 @@ const POSTS_COUNT = {
   "kimberly.loaiza": 3200, tiktok: 1600, zachking: 920, domelipa: 1450,
 };
 
+// Themed captions per creator — keeps posts feeling authentic
+const CAPTIONS = {
+  leomessi:        ["🏆", "Un sueño cumplido. Gracias a todos.", "Trabajando duro cada día 💪", "¡Vamos! 🔥", "Con mi familia 🤍", "El fútbol es mi vida.", "Gracias por el apoyo.", "🐐", "Preparando el próximo partido."],
+  selenagomez:     ["so grateful 🤍", "rare beauty update 💄", "mental health matters", "love you all 🙏", "behind the scenes ✨", "grateful for every moment", "new music soon 🎵", "rare 💕", "you are not alone 🤍"],
+  kyliejenner:     ["obsessed with this look 💄", "new @kyliecosmetics drop ✨", "mommy mode 🤍", "just a vibe 🌊", "BTS 📸", "love you guys 💕", "glam day 💋", "stormi 🦋", "today's look 👑"],
+  therock:         ["Iron Paradise 🏋️", "Cheat meal Sunday 🍕", "Grateful. Blessed. Driven. 💪", "Hard work pays off.", "Tequila o'clock 🥃", "For my family 🤍", "Set life 🎬", "Rise and grind ⏰", "ZOA time ⚡️"],
+  arianagrande:    ["💕", "thank u", "forever grateful 🤍", "✨", "7 rings forever", "new era 🌙", "missing you all", "thank u, next 💋", "🫶"],
+  kimkardashian:   ["SKIMS drop 🖤", "SKKN launch ✨", "family everything 💕", "glam team did that 💄", "BTS 📸", "new @skims piece 🤍", "grateful for this life", "kids make everything better 🤍", "slay 👑"],
+  beyonce:         ["🍋", "grateful 🤍", "Renaissance 💛", "for the culture", "🐝", "mother ✨", "love on top 💕", "run the world 👑", "💫"],
+  khloekardashian: ["GOOD AMERICAN 💪", "true thompsons 🤍", "workout mode 🏋️", "grateful 💕", "mom life is the best life", "GYM TIME 💪", "healthy is the new fabulous", "true 🤍", "good vibes only ✨"],
+  checkgate:       ["🎵 Baby Shark doo doo doo!", "Let's count together! 1️⃣2️⃣3️⃣", "Wheels on the bus 🚌", "New episode out now! 🌟", "Learning is fun! 📚", "Colors with Cocomelon 🌈", "Sing along! 🎶", "ABC song 🔤", "Bedtime songs 🌙"],
+  setindia:        ["नया एपिसोड अभी देखें! 📺", "Top moment of the week 🔥", "Drama. Emotions. Entertainment. ❤️", "Weekend entertainment sorted ✅", "Can't miss this! 😱", "Your favourite show 📺", "Tonight's best scene 🎭", "New episode dropping soon ⏰", "Blockbuster content 🎬"],
+  VladandNiki:     ["New adventure with Vlad! 🚀", "Playing with Niki 💛", "Toys and fun! 🎮", "Brothers having fun! 👫", "New video out now! ▶️", "Super fun day! ⚡️", "Challenge time! 🏆", "Family fun 🤍", "New toy unboxing! 📦"],
+  KidsDianaShow:   ["Diana's new adventure! 🌸", "Playing with Roma 🤍", "New video! ▶️", "Having so much fun! 🎉", "Yummy food challenge 🍕", "Dress up time 👗", "Diana learns! 📚", "Surprise! 🎁", "Fun day with family 💕"],
+  LikeNastyaofficial: ["New adventure! 🌟", "Playing with Stacy 🤍", "Fun challenge! 🎯", "New video out! ▶️", "Daddy and me 💕", "Learning together 📚", "Surprise unboxing 📦", "Travel day ✈️", "Best day ever! 🎉"],
+  zeemusiccompany: ["🎵 New song out now!", "Blockbuster track 🔥", "Full song link in bio 🎶", "New release! Hit play ▶️", "Chart-topper 🏆", "Listen now 🎧", "New music video 🎬", "Your favourite song 💃", "Weekend playlist sorted 🎵"],
+  PewDiePie:       ["bro 💀", "new video up! ▶️", "Minecraft arc 🌿", "bro fist ✊", "this is fine 🔥", "gaming 🎮", "I don't know what I'm doing", "very cool 😎", "thank you 100 million bros 🤍"],
+  WWEFanNation:    ["AND NEW! 🏆", "This match was INSANE! 😱", "The crowd goes wild! 🔥", "Championship moment 👑", "Iconic entrance 💥", "Behind the scenes at WWE 🎬", "Superstar spotlight ⭐️", "WrestleMania moment 🏟️", "Title shot 💪"],
+  charlidamelio:   ["dance 🩰", "new video ▶️", "grateful 🤍", "just dancing 💕", "besties 🫶", "trend incoming 🔥", "choreo check ✨", "touring soon 🌍", "thank u for everything 🤍"],
+  willsmith:       ["Fresh Prince energy 👑", "On set 🎬", "Family is everything 🤍", "Grateful 🙏", "On the road 🚀", "Make it happen 💪", "Love and light 🌟", "Storytelling is my superpower ✨", "Good vibes only 🤍"],
+  bellapoarch:     ["new music 🎵", "build a bitch 💕", "grateful 🤍", "studio session 🎙️", "tour life 🌍", "for you 💋", "new video ▶️", "thank u 🤍", "bella 🩷"],
+  addisonre:       ["new @item.beauty drop 💄", "dance break 💃", "grateful 🤍", "AD | @american_eagle 👖", "behind the scenes 📸", "besties 🫶", "vibe check ✨", "new music 🎵", "thank u all 🤍"],
+  "kimberly.loaiza": ["tu lindura mayor 🦋", "nueva canción 🎵", "familia 🤍", "gracias a todos 💕", "nueva colección ✨", "con mi bebé 🍼", "en el estudio 🎙️", "video nuevo ▶️", "bendecida 🙏"],
+  tiktok:          ["Trending on TikTok 🔥", "For You 📲", "This week's trend ✨", "Creator spotlight 🌟", "Duet this! 🎵", "TikTok made me do it 💀", "New feature drop 🚀", "Community 🤍", "For the culture ✊"],
+  zachking:        ["Magic time ✨", "Did you see that? 👀", "New trick ▶️", "Behind the magic 🎩", "How did I do that? 🤯", "Real or fake? 😱", "Magic in real life ✨", "Making the impossible possible 🌟", "Zach King magic 🪄"],
+  domelipa:        ["nueva canción 🦁", "música ♥️", "studio life 🎙️", "gracias por el apoyo 🤍", "video nuevo ▶️", "viva la música 🎵", "en el escenario 🎤", "próximamente 🔥", "bendecida 💕"],
+};
+
+// Seeded pseudo-random for deterministic variation (no external deps)
+function seededRand(seed) {
+  const x = Math.sin(seed) * 10000;
+  return x - Math.floor(x);
+}
+
+// Generate 9 posts per profile with Picsum photos (seeded by username+index)
+function generatePosts(id, avgLikes, avgComments) {
+  const captions = CAPTIONS[id] ?? Array(9).fill("");
+  return Array.from({ length: 9 }, (_, i) => {
+    const seed = id.split("").reduce((a, c) => a + c.charCodeAt(0), 0) + i * 37;
+    const variation = 0.6 + seededRand(seed) * 0.8; // 0.6× to 1.4× avg
+    const likes = Math.round(avgLikes * variation);
+    const comments = Math.round(avgComments * (0.7 + seededRand(seed + 7) * 0.6));
+    // Picsum seed ensures the same image always loads for the same post
+    const imgSeed = `${id}${i}`;
+    const imgUrl = `https://picsum.photos/seed/${imgSeed}/800/800`;
+    return {
+      post_id: `${id}_post_${i + 1}`,
+      image: imgUrl,
+      thumbnail: imgUrl,
+      text: captions[i] ?? "",
+      stat: { likes, comments },
+    };
+  });
+}
+
 // ── Build and write each missing profile ────────────────────────────────────
+
+// Original 6 profiles from the starter data — never overwrite these
+const ORIGINALS = new Set(["MrBeast6000", "cristiano", "instagram", "khaby.lame", "mrbeast", "tseries"]);
 
 let created = 0;
 
@@ -140,7 +198,7 @@ let created = 0;
   data.accounts.forEach((a) => {
     const u = a.account.user_profile;
     const id = u.username ?? u.handle ?? u.user_id;
-    if (existing.has(id)) return;
+    if (ORIGINALS.has(id)) return; // never overwrite starter data
 
     const genderData = GENDER[id] ?? [{ code: "MALE", weight: 0.55 }];
     const maleWeight = genderData[0].code === "MALE" ? genderData[0].weight : 1 - genderData[0].weight;
@@ -171,7 +229,7 @@ let created = 0;
           engagement_rate: u.engagement_rate ?? 0.01,
           avg_likes: avgLikes,
           avg_comments: avgComments,
-          top_posts: [],
+          top_posts: generatePosts(id, avgLikes, avgComments),
         },
         audience_followers: {
           success: true,
@@ -203,7 +261,7 @@ let created = 0;
 
     const outPath = path.join(OUT, `${id}.json`);
     fs.writeFileSync(outPath, JSON.stringify(profile, null, 2));
-    console.log(`✓ Created ${id}.json`);
+    console.log(`✓ ${existing.has(id) ? "Updated" : "Created"} ${id}.json`);
     created++;
   });
 });

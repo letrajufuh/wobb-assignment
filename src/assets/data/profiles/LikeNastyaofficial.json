@@ -23,12 +23,103 @@
       "engagement_rate": 0.0005462644628099173,
       "avg_likes": 54200,
       "avg_comments": 2168,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "LikeNastyaofficial_post_1",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial0/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial0/800/800",
+          "text": "New adventure! 🌟",
+          "stat": {
+            "likes": 75016,
+            "comments": 1783
+          }
+        },
+        {
+          "post_id": "LikeNastyaofficial_post_2",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial1/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial1/800/800",
+          "text": "Playing with Stacy 🤍",
+          "stat": {
+            "likes": 60753,
+            "comments": 1871
+          }
+        },
+        {
+          "post_id": "LikeNastyaofficial_post_3",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial2/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial2/800/800",
+          "text": "Fun challenge! 🎯",
+          "stat": {
+            "likes": 62469,
+            "comments": 2496
+          }
+        },
+        {
+          "post_id": "LikeNastyaofficial_post_4",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial3/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial3/800/800",
+          "text": "New video out! ▶️",
+          "stat": {
+            "likes": 74551,
+            "comments": 1780
+          }
+        },
+        {
+          "post_id": "LikeNastyaofficial_post_5",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial4/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial4/800/800",
+          "text": "Daddy and me 💕",
+          "stat": {
+            "likes": 43177,
+            "comments": 1827
+          }
+        },
+        {
+          "post_id": "LikeNastyaofficial_post_6",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial5/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial5/800/800",
+          "text": "Learning together 📚",
+          "stat": {
+            "likes": 62829,
+            "comments": 2554
+          }
+        },
+        {
+          "post_id": "LikeNastyaofficial_post_7",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial6/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial6/800/800",
+          "text": "Surprise unboxing 📦",
+          "stat": {
+            "likes": 63024,
+            "comments": 1811
+          }
+        },
+        {
+          "post_id": "LikeNastyaofficial_post_8",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial7/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial7/800/800",
+          "text": "Travel day ✈️",
+          "stat": {
+            "likes": 75262,
+            "comments": 2434
+          }
+        },
+        {
+          "post_id": "LikeNastyaofficial_post_9",
+          "image": "https://picsum.photos/seed/LikeNastyaofficial8/800/800",
+          "thumbnail": "https://picsum.photos/seed/LikeNastyaofficial8/800/800",
+          "text": "Best day ever! 🎉",
+          "stat": {
+            "likes": 46358,
+            "comments": 2174
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.816,
+        "audience_credibility": 0.757,
         "audience_genders": [
           {
             "code": "MALE",

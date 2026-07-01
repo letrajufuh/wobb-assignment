@@ -23,12 +23,103 @@
       "engagement_rate": 0.005775124899587986,
       "avg_likes": 1876618,
       "avg_comments": 75065,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "kyliejenner_post_1",
+          "image": "https://picsum.photos/seed/kyliejenner0/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner0/800/800",
+          "text": "obsessed with this look 💄",
+          "stat": {
+            "likes": 1428263,
+            "comments": 63269
+          }
+        },
+        {
+          "post_id": "kyliejenner_post_2",
+          "image": "https://picsum.photos/seed/kyliejenner1/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner1/800/800",
+          "text": "new @kyliecosmetics drop ✨",
+          "stat": {
+            "likes": 1755948,
+            "comments": 64088
+          }
+        },
+        {
+          "post_id": "kyliejenner_post_3",
+          "image": "https://picsum.photos/seed/kyliejenner2/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner2/800/800",
+          "text": "mommy mode 🤍",
+          "stat": {
+            "likes": 2255556,
+            "comments": 76522
+          }
+        },
+        {
+          "post_id": "kyliejenner_post_4",
+          "image": "https://picsum.photos/seed/kyliejenner3/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner3/800/800",
+          "text": "just a vibe 🌊",
+          "stat": {
+            "likes": 1657959,
+            "comments": 86310
+          }
+        },
+        {
+          "post_id": "kyliejenner_post_5",
+          "image": "https://picsum.photos/seed/kyliejenner4/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner4/800/800",
+          "text": "BTS 📸",
+          "stat": {
+            "likes": 1459249,
+            "comments": 89316
+          }
+        },
+        {
+          "post_id": "kyliejenner_post_6",
+          "image": "https://picsum.photos/seed/kyliejenner5/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner5/800/800",
+          "text": "love you guys 💕",
+          "stat": {
+            "likes": 2031492,
+            "comments": 60938
+          }
+        },
+        {
+          "post_id": "kyliejenner_post_7",
+          "image": "https://picsum.photos/seed/kyliejenner6/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner6/800/800",
+          "text": "glam day 💋",
+          "stat": {
+            "likes": 1263173,
+            "comments": 54487
+          }
+        },
+        {
+          "post_id": "kyliejenner_post_8",
+          "image": "https://picsum.photos/seed/kyliejenner7/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner7/800/800",
+          "text": "stormi 🦋",
+          "stat": {
+            "likes": 1356485,
+            "comments": 91721
+          }
+        },
+        {
+          "post_id": "kyliejenner_post_9",
+          "image": "https://picsum.photos/seed/kyliejenner8/800/800",
+          "thumbnail": "https://picsum.photos/seed/kyliejenner8/800/800",
+          "text": "today's look 👑",
+          "stat": {
+            "likes": 2245060,
+            "comments": 60471
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.817,
+        "audience_credibility": 0.832,
         "audience_genders": [
           {
             "code": "MALE",

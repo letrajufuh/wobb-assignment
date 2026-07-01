@@ -23,12 +23,103 @@
       "engagement_rate": 0.0016607171314741037,
       "avg_likes": 102543,
       "avg_comments": 4102,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "willsmith_post_1",
+          "image": "https://picsum.photos/seed/willsmith0/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith0/800/800",
+          "text": "Fresh Prince energy 👑",
+          "stat": {
+            "likes": 88669,
+            "comments": 3495
+          }
+        },
+        {
+          "post_id": "willsmith_post_2",
+          "image": "https://picsum.photos/seed/willsmith1/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith1/800/800",
+          "text": "On set 🎬",
+          "stat": {
+            "likes": 119991,
+            "comments": 4132
+          }
+        },
+        {
+          "post_id": "willsmith_post_3",
+          "image": "https://picsum.photos/seed/willsmith2/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith2/800/800",
+          "text": "Family is everything 🤍",
+          "stat": {
+            "likes": 90284,
+            "comments": 5299
+          }
+        },
+        {
+          "post_id": "willsmith_post_4",
+          "image": "https://picsum.photos/seed/willsmith3/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith3/800/800",
+          "text": "Grateful 🙏",
+          "stat": {
+            "likes": 114349,
+            "comments": 4292
+          }
+        },
+        {
+          "post_id": "willsmith_post_5",
+          "image": "https://picsum.photos/seed/willsmith4/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith4/800/800",
+          "text": "On the road 🚀",
+          "stat": {
+            "likes": 114118,
+            "comments": 5177
+          }
+        },
+        {
+          "post_id": "willsmith_post_6",
+          "image": "https://picsum.photos/seed/willsmith5/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith5/800/800",
+          "text": "Make it happen 💪",
+          "stat": {
+            "likes": 69382,
+            "comments": 3523
+          }
+        },
+        {
+          "post_id": "willsmith_post_7",
+          "image": "https://picsum.photos/seed/willsmith6/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith6/800/800",
+          "text": "Love and light 🌟",
+          "stat": {
+            "likes": 80589,
+            "comments": 4173
+          }
+        },
+        {
+          "post_id": "willsmith_post_8",
+          "image": "https://picsum.photos/seed/willsmith7/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith7/800/800",
+          "text": "Storytelling is my superpower ✨",
+          "stat": {
+            "likes": 107294,
+            "comments": 5203
+          }
+        },
+        {
+          "post_id": "willsmith_post_9",
+          "image": "https://picsum.photos/seed/willsmith8/800/800",
+          "thumbnail": "https://picsum.photos/seed/willsmith8/800/800",
+          "text": "Good vibes only 🤍",
+          "stat": {
+            "likes": 70721,
+            "comments": 4810
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.762,
+        "audience_credibility": 0.818,
         "audience_genders": [
           {
             "code": "MALE",

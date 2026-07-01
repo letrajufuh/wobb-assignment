@@ -23,12 +23,103 @@
       "engagement_rate": 0.0002720714285714286,
       "avg_likes": 28110,
       "avg_comments": 1124,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "VladandNiki_post_1",
+          "image": "https://picsum.photos/seed/VladandNiki0/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki0/800/800",
+          "text": "New adventure with Vlad! 🚀",
+          "stat": {
+            "likes": 35141,
+            "comments": 1221
+          }
+        },
+        {
+          "post_id": "VladandNiki_post_2",
+          "image": "https://picsum.photos/seed/VladandNiki1/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki1/800/800",
+          "text": "Playing with Niki 💛",
+          "stat": {
+            "likes": 21856,
+            "comments": 1219
+          }
+        },
+        {
+          "post_id": "VladandNiki_post_3",
+          "image": "https://picsum.photos/seed/VladandNiki2/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki2/800/800",
+          "text": "Toys and fun! 🎮",
+          "stat": {
+            "likes": 31264,
+            "comments": 851
+          }
+        },
+        {
+          "post_id": "VladandNiki_post_4",
+          "image": "https://picsum.photos/seed/VladandNiki3/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki3/800/800",
+          "text": "Brothers having fun! 👫",
+          "stat": {
+            "likes": 29222,
+            "comments": 944
+          }
+        },
+        {
+          "post_id": "VladandNiki_post_5",
+          "image": "https://picsum.photos/seed/VladandNiki4/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki4/800/800",
+          "text": "New video out now! ▶️",
+          "stat": {
+            "likes": 29810,
+            "comments": 1163
+          }
+        },
+        {
+          "post_id": "VladandNiki_post_6",
+          "image": "https://picsum.photos/seed/VladandNiki5/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki5/800/800",
+          "text": "Super fun day! ⚡️",
+          "stat": {
+            "likes": 38782,
+            "comments": 862
+          }
+        },
+        {
+          "post_id": "VladandNiki_post_7",
+          "image": "https://picsum.photos/seed/VladandNiki6/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki6/800/800",
+          "text": "Challenge time! 🏆",
+          "stat": {
+            "likes": 18265,
+            "comments": 1347
+          }
+        },
+        {
+          "post_id": "VladandNiki_post_8",
+          "image": "https://picsum.photos/seed/VladandNiki7/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki7/800/800",
+          "text": "Family fun 🤍",
+          "stat": {
+            "likes": 35024,
+            "comments": 1371
+          }
+        },
+        {
+          "post_id": "VladandNiki_post_9",
+          "image": "https://picsum.photos/seed/VladandNiki8/800/800",
+          "thumbnail": "https://picsum.photos/seed/VladandNiki8/800/800",
+          "text": "New toy unboxing! 📦",
+          "stat": {
+            "likes": 27647,
+            "comments": 986
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.837,
+        "audience_credibility": 0.761,
         "audience_genders": [
           {
             "code": "MALE",

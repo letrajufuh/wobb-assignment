@@ -23,12 +23,103 @@
       "engagement_rate": 0.007742116402116402,
       "avg_likes": 599937,
       "avg_comments": 23997,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "bellapoarch_post_1",
+          "image": "https://picsum.photos/seed/bellapoarch0/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch0/800/800",
+          "text": "new music 🎵",
+          "stat": {
+            "likes": 701588,
+            "comments": 17145
+          }
+        },
+        {
+          "post_id": "bellapoarch_post_2",
+          "image": "https://picsum.photos/seed/bellapoarch1/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch1/800/800",
+          "text": "build a bitch 💕",
+          "stat": {
+            "likes": 787982,
+            "comments": 20391
+          }
+        },
+        {
+          "post_id": "bellapoarch_post_3",
+          "image": "https://picsum.photos/seed/bellapoarch2/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch2/800/800",
+          "text": "grateful 🤍",
+          "stat": {
+            "likes": 461457,
+            "comments": 18054
+          }
+        },
+        {
+          "post_id": "bellapoarch_post_4",
+          "image": "https://picsum.photos/seed/bellapoarch3/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch3/800/800",
+          "text": "studio session 🎙️",
+          "stat": {
+            "likes": 634034,
+            "comments": 20847
+          }
+        },
+        {
+          "post_id": "bellapoarch_post_5",
+          "image": "https://picsum.photos/seed/bellapoarch4/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch4/800/800",
+          "text": "tour life 🌍",
+          "stat": {
+            "likes": 822722,
+            "comments": 19887
+          }
+        },
+        {
+          "post_id": "bellapoarch_post_6",
+          "image": "https://picsum.photos/seed/bellapoarch5/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch5/800/800",
+          "text": "for you 💋",
+          "stat": {
+            "likes": 418396,
+            "comments": 17465
+          }
+        },
+        {
+          "post_id": "bellapoarch_post_7",
+          "image": "https://picsum.photos/seed/bellapoarch6/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch6/800/800",
+          "text": "new video ▶️",
+          "stat": {
+            "likes": 786592,
+            "comments": 27354
+          }
+        },
+        {
+          "post_id": "bellapoarch_post_8",
+          "image": "https://picsum.photos/seed/bellapoarch7/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch7/800/800",
+          "text": "thank u 🤍",
+          "stat": {
+            "likes": 718311,
+            "comments": 25217
+          }
+        },
+        {
+          "post_id": "bellapoarch_post_9",
+          "image": "https://picsum.photos/seed/bellapoarch8/800/800",
+          "thumbnail": "https://picsum.photos/seed/bellapoarch8/800/800",
+          "text": "bella 🩷",
+          "stat": {
+            "likes": 685212,
+            "comments": 20724
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.86,
+        "audience_credibility": 0.758,
         "audience_genders": [
           {
             "code": "MALE",

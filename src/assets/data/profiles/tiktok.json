@@ -23,12 +23,103 @@
       "engagement_rate": 0.0005080413625304137,
       "avg_likes": 34244,
       "avg_comments": 1370,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "tiktok_post_1",
+          "image": "https://picsum.photos/seed/tiktok0/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok0/800/800",
+          "text": "Trending on TikTok 🔥",
+          "stat": {
+            "likes": 24948,
+            "comments": 1478
+          }
+        },
+        {
+          "post_id": "tiktok_post_2",
+          "image": "https://picsum.photos/seed/tiktok1/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok1/800/800",
+          "text": "For You 📲",
+          "stat": {
+            "likes": 45331,
+            "comments": 1478
+          }
+        },
+        {
+          "post_id": "tiktok_post_3",
+          "image": "https://picsum.photos/seed/tiktok2/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok2/800/800",
+          "text": "This week's trend ✨",
+          "stat": {
+            "likes": 47243,
+            "comments": 1050
+          }
+        },
+        {
+          "post_id": "tiktok_post_4",
+          "image": "https://picsum.photos/seed/tiktok3/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok3/800/800",
+          "text": "Creator spotlight 🌟",
+          "stat": {
+            "likes": 24694,
+            "comments": 1196
+          }
+        },
+        {
+          "post_id": "tiktok_post_5",
+          "image": "https://picsum.photos/seed/tiktok4/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok4/800/800",
+          "text": "Duet this! 🎵",
+          "stat": {
+            "likes": 44202,
+            "comments": 1296
+          }
+        },
+        {
+          "post_id": "tiktok_post_6",
+          "image": "https://picsum.photos/seed/tiktok5/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok5/800/800",
+          "text": "TikTok made me do it 💀",
+          "stat": {
+            "likes": 22106,
+            "comments": 1213
+          }
+        },
+        {
+          "post_id": "tiktok_post_7",
+          "image": "https://picsum.photos/seed/tiktok6/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok6/800/800",
+          "text": "New feature drop 🚀",
+          "stat": {
+            "likes": 25171,
+            "comments": 1532
+          }
+        },
+        {
+          "post_id": "tiktok_post_8",
+          "image": "https://picsum.photos/seed/tiktok7/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok7/800/800",
+          "text": "Community 🤍",
+          "stat": {
+            "likes": 47840,
+            "comments": 1414
+          }
+        },
+        {
+          "post_id": "tiktok_post_9",
+          "image": "https://picsum.photos/seed/tiktok8/800/800",
+          "thumbnail": "https://picsum.photos/seed/tiktok8/800/800",
+          "text": "For the culture ✊",
+          "stat": {
+            "likes": 45988,
+            "comments": 1422
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.795,
+        "audience_credibility": 0.747,
         "audience_genders": [
           {
             "code": "MALE",

@@ -23,12 +23,103 @@
       "engagement_rate": 0.0014445031924019435,
       "avg_likes": 467973,
       "avg_comments": 18719,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "therock_post_1",
+          "image": "https://picsum.photos/seed/therock0/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock0/800/800",
+          "text": "Iron Paradise 🏋️",
+          "stat": {
+            "likes": 484218,
+            "comments": 20457
+          }
+        },
+        {
+          "post_id": "therock_post_2",
+          "image": "https://picsum.photos/seed/therock1/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock1/800/800",
+          "text": "Cheat meal Sunday 🍕",
+          "stat": {
+            "likes": 405509,
+            "comments": 15172
+          }
+        },
+        {
+          "post_id": "therock_post_3",
+          "image": "https://picsum.photos/seed/therock2/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock2/800/800",
+          "text": "Grateful. Blessed. Driven. 💪",
+          "stat": {
+            "likes": 291330,
+            "comments": 17930
+          }
+        },
+        {
+          "post_id": "therock_post_4",
+          "image": "https://picsum.photos/seed/therock3/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock3/800/800",
+          "text": "Hard work pays off.",
+          "stat": {
+            "likes": 523854,
+            "comments": 20565
+          }
+        },
+        {
+          "post_id": "therock_post_5",
+          "image": "https://picsum.photos/seed/therock4/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock4/800/800",
+          "text": "Tequila o'clock 🥃",
+          "stat": {
+            "likes": 293043,
+            "comments": 20890
+          }
+        },
+        {
+          "post_id": "therock_post_6",
+          "image": "https://picsum.photos/seed/therock5/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock5/800/800",
+          "text": "For my family 🤍",
+          "stat": {
+            "likes": 282162,
+            "comments": 15307
+          }
+        },
+        {
+          "post_id": "therock_post_7",
+          "image": "https://picsum.photos/seed/therock6/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock6/800/800",
+          "text": "Set life 🎬",
+          "stat": {
+            "likes": 570684,
+            "comments": 18923
+          }
+        },
+        {
+          "post_id": "therock_post_8",
+          "image": "https://picsum.photos/seed/therock7/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock7/800/800",
+          "text": "Rise and grind ⏰",
+          "stat": {
+            "likes": 602564,
+            "comments": 20164
+          }
+        },
+        {
+          "post_id": "therock_post_9",
+          "image": "https://picsum.photos/seed/therock8/800/800",
+          "thumbnail": "https://picsum.photos/seed/therock8/800/800",
+          "text": "ZOA time ⚡️",
+          "stat": {
+            "likes": 383348,
+            "comments": 19255
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.764,
+        "audience_credibility": 0.752,
         "audience_genders": [
           {
             "code": "MALE",

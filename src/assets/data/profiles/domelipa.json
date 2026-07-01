@@ -23,12 +23,103 @@
       "engagement_rate": 0.013312002635046113,
       "avg_likes": 828512,
       "avg_comments": 33140,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "domelipa_post_1",
+          "image": "https://picsum.photos/seed/domelipa0/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa0/800/800",
+          "text": "nueva canción 🦁",
+          "stat": {
+            "likes": 1130686,
+            "comments": 28712
+          }
+        },
+        {
+          "post_id": "domelipa_post_2",
+          "image": "https://picsum.photos/seed/domelipa1/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa1/800/800",
+          "text": "música ♥️",
+          "stat": {
+            "likes": 536911,
+            "comments": 26914
+          }
+        },
+        {
+          "post_id": "domelipa_post_3",
+          "image": "https://picsum.photos/seed/domelipa2/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa2/800/800",
+          "text": "studio life 🎙️",
+          "stat": {
+            "likes": 839826,
+            "comments": 34258
+          }
+        },
+        {
+          "post_id": "domelipa_post_4",
+          "image": "https://picsum.photos/seed/domelipa3/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa3/800/800",
+          "text": "gracias por el apoyo 🤍",
+          "stat": {
+            "likes": 1120158,
+            "comments": 35770
+          }
+        },
+        {
+          "post_id": "domelipa_post_5",
+          "image": "https://picsum.photos/seed/domelipa4/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa4/800/800",
+          "text": "video nuevo ▶️",
+          "stat": {
+            "likes": 750397,
+            "comments": 28536
+          }
+        },
+        {
+          "post_id": "domelipa_post_6",
+          "image": "https://picsum.photos/seed/domelipa5/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa5/800/800",
+          "text": "viva la música 🎵",
+          "stat": {
+            "likes": 1111204,
+            "comments": 34021
+          }
+        },
+        {
+          "post_id": "domelipa_post_7",
+          "image": "https://picsum.photos/seed/domelipa6/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa6/800/800",
+          "text": "en el escenario 🎤",
+          "stat": {
+            "likes": 560518,
+            "comments": 32191
+          }
+        },
+        {
+          "post_id": "domelipa_post_8",
+          "image": "https://picsum.photos/seed/domelipa7/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa7/800/800",
+          "text": "próximamente 🔥",
+          "stat": {
+            "likes": 953862,
+            "comments": 24720
+          }
+        },
+        {
+          "post_id": "domelipa_post_9",
+          "image": "https://picsum.photos/seed/domelipa8/800/800",
+          "thumbnail": "https://picsum.photos/seed/domelipa8/800/800",
+          "text": "bendecida 💕",
+          "stat": {
+            "likes": 700772,
+            "comments": 26728
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.767,
+        "audience_credibility": 0.847,
         "audience_genders": [
           {
             "code": "MALE",

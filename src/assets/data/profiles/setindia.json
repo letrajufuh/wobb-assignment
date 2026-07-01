@@ -24,12 +24,103 @@
       "engagement_rate": 0.0000020056179775280897,
       "avg_likes": 293,
       "avg_comments": 12,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "setindia_post_1",
+          "image": "https://picsum.photos/seed/setindia0/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia0/800/800",
+          "text": "नया एपिसोड अभी देखें! 📺",
+          "stat": {
+            "likes": 231,
+            "comments": 14
+          }
+        },
+        {
+          "post_id": "setindia_post_2",
+          "image": "https://picsum.photos/seed/setindia1/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia1/800/800",
+          "text": "Top moment of the week 🔥",
+          "stat": {
+            "likes": 205,
+            "comments": 10
+          }
+        },
+        {
+          "post_id": "setindia_post_3",
+          "image": "https://picsum.photos/seed/setindia2/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia2/800/800",
+          "text": "Drama. Emotions. Entertainment. ❤️",
+          "stat": {
+            "likes": 359,
+            "comments": 13
+          }
+        },
+        {
+          "post_id": "setindia_post_4",
+          "image": "https://picsum.photos/seed/setindia3/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia3/800/800",
+          "text": "Weekend entertainment sorted ✅",
+          "stat": {
+            "likes": 379,
+            "comments": 15
+          }
+        },
+        {
+          "post_id": "setindia_post_5",
+          "image": "https://picsum.photos/seed/setindia4/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia4/800/800",
+          "text": "Can't miss this! 😱",
+          "stat": {
+            "likes": 252,
+            "comments": 9
+          }
+        },
+        {
+          "post_id": "setindia_post_6",
+          "image": "https://picsum.photos/seed/setindia5/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia5/800/800",
+          "text": "Your favourite show 📺",
+          "stat": {
+            "likes": 362,
+            "comments": 14
+          }
+        },
+        {
+          "post_id": "setindia_post_7",
+          "image": "https://picsum.photos/seed/setindia6/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia6/800/800",
+          "text": "Tonight's best scene 🎭",
+          "stat": {
+            "likes": 243,
+            "comments": 12
+          }
+        },
+        {
+          "post_id": "setindia_post_8",
+          "image": "https://picsum.photos/seed/setindia7/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia7/800/800",
+          "text": "New episode dropping soon ⏰",
+          "stat": {
+            "likes": 233,
+            "comments": 15
+          }
+        },
+        {
+          "post_id": "setindia_post_9",
+          "image": "https://picsum.photos/seed/setindia8/800/800",
+          "thumbnail": "https://picsum.photos/seed/setindia8/800/800",
+          "text": "Blockbuster content 🎬",
+          "stat": {
+            "likes": 407,
+            "comments": 13
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.807,
+        "audience_credibility": 0.722,
         "audience_genders": [
           {
             "code": "MALE",

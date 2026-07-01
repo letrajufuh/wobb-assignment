@@ -23,12 +23,103 @@
       "engagement_rate": 0.005200393873750872,
       "avg_likes": 1535527,
       "avg_comments": 61421,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "kimkardashian_post_1",
+          "image": "https://picsum.photos/seed/kimkardashian0/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian0/800/800",
+          "text": "SKIMS drop 🖤",
+          "stat": {
+            "likes": 1709085,
+            "comments": 64940
+          }
+        },
+        {
+          "post_id": "kimkardashian_post_2",
+          "image": "https://picsum.photos/seed/kimkardashian1/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian1/800/800",
+          "text": "SKKN launch ✨",
+          "stat": {
+            "likes": 2000392,
+            "comments": 69402
+          }
+        },
+        {
+          "post_id": "kimkardashian_post_3",
+          "image": "https://picsum.photos/seed/kimkardashian2/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian2/800/800",
+          "text": "family everything 💕",
+          "stat": {
+            "likes": 2021843,
+            "comments": 76058
+          }
+        },
+        {
+          "post_id": "kimkardashian_post_4",
+          "image": "https://picsum.photos/seed/kimkardashian3/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian3/800/800",
+          "text": "glam team did that 💄",
+          "stat": {
+            "likes": 1990182,
+            "comments": 65421
+          }
+        },
+        {
+          "post_id": "kimkardashian_post_5",
+          "image": "https://picsum.photos/seed/kimkardashian4/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian4/800/800",
+          "text": "BTS 📸",
+          "stat": {
+            "likes": 1532483,
+            "comments": 57379
+          }
+        },
+        {
+          "post_id": "kimkardashian_post_6",
+          "image": "https://picsum.photos/seed/kimkardashian5/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian5/800/800",
+          "text": "new @skims piece 🤍",
+          "stat": {
+            "likes": 970381,
+            "comments": 67574
+          }
+        },
+        {
+          "post_id": "kimkardashian_post_7",
+          "image": "https://picsum.photos/seed/kimkardashian6/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian6/800/800",
+          "text": "grateful for this life",
+          "stat": {
+            "likes": 2105727,
+            "comments": 69717
+          }
+        },
+        {
+          "post_id": "kimkardashian_post_8",
+          "image": "https://picsum.photos/seed/kimkardashian7/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian7/800/800",
+          "text": "kids make everything better 🤍",
+          "stat": {
+            "likes": 1966526,
+            "comments": 52921
+          }
+        },
+        {
+          "post_id": "kimkardashian_post_9",
+          "image": "https://picsum.photos/seed/kimkardashian8/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimkardashian8/800/800",
+          "text": "slay 👑",
+          "stat": {
+            "likes": 1359633,
+            "comments": 43380
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.763,
+        "audience_credibility": 0.74,
         "audience_genders": [
           {
             "code": "MALE",

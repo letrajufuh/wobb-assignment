@@ -23,12 +23,103 @@
       "engagement_rate": 0.01785809234507898,
       "avg_likes": 1205171,
       "avg_comments": 48207,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "kimberly.loaiza_post_1",
+          "image": "https://picsum.photos/seed/kimberly.loaiza0/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza0/800/800",
+          "text": "tu lindura mayor 🦋",
+          "stat": {
+            "likes": 803224,
+            "comments": 60627
+          }
+        },
+        {
+          "post_id": "kimberly.loaiza_post_2",
+          "image": "https://picsum.photos/seed/kimberly.loaiza1/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza1/800/800",
+          "text": "nueva canción 🎵",
+          "stat": {
+            "likes": 1552256,
+            "comments": 54455
+          }
+        },
+        {
+          "post_id": "kimberly.loaiza_post_3",
+          "image": "https://picsum.photos/seed/kimberly.loaiza2/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza2/800/800",
+          "text": "familia 🤍",
+          "stat": {
+            "likes": 1363264,
+            "comments": 37198
+          }
+        },
+        {
+          "post_id": "kimberly.loaiza_post_4",
+          "image": "https://picsum.photos/seed/kimberly.loaiza3/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza3/800/800",
+          "text": "gracias a todos 💕",
+          "stat": {
+            "likes": 1537122,
+            "comments": 51648
+          }
+        },
+        {
+          "post_id": "kimberly.loaiza_post_5",
+          "image": "https://picsum.photos/seed/kimberly.loaiza4/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza4/800/800",
+          "text": "nueva colección ✨",
+          "stat": {
+            "likes": 797724,
+            "comments": 34097
+          }
+        },
+        {
+          "post_id": "kimberly.loaiza_post_6",
+          "image": "https://picsum.photos/seed/kimberly.loaiza5/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza5/800/800",
+          "text": "con mi bebé 🍼",
+          "stat": {
+            "likes": 975191,
+            "comments": 36805
+          }
+        },
+        {
+          "post_id": "kimberly.loaiza_post_7",
+          "image": "https://picsum.photos/seed/kimberly.loaiza6/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza6/800/800",
+          "text": "en el estudio 🎙️",
+          "stat": {
+            "likes": 1648979,
+            "comments": 42193
+          }
+        },
+        {
+          "post_id": "kimberly.loaiza_post_8",
+          "image": "https://picsum.photos/seed/kimberly.loaiza7/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza7/800/800",
+          "text": "video nuevo ▶️",
+          "stat": {
+            "likes": 1592295,
+            "comments": 59016
+          }
+        },
+        {
+          "post_id": "kimberly.loaiza_post_9",
+          "image": "https://picsum.photos/seed/kimberly.loaiza8/800/800",
+          "thumbnail": "https://picsum.photos/seed/kimberly.loaiza8/800/800",
+          "text": "bendecida 🙏",
+          "stat": {
+            "likes": 856850,
+            "comments": 58192
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.859,
+        "audience_credibility": 0.84,
         "audience_genders": [
           {
             "code": "MALE",

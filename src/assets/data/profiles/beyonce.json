@@ -23,12 +23,103 @@
       "engagement_rate": 0.006244307371992641,
       "avg_likes": 1611840,
       "avg_comments": 64474,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "beyonce_post_1",
+          "image": "https://picsum.photos/seed/beyonce0/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce0/800/800",
+          "text": "🍋",
+          "stat": {
+            "likes": 1192814,
+            "comments": 55251
+          }
+        },
+        {
+          "post_id": "beyonce_post_2",
+          "image": "https://picsum.photos/seed/beyonce1/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce1/800/800",
+          "text": "grateful 🤍",
+          "stat": {
+            "likes": 2241832,
+            "comments": 73734
+          }
+        },
+        {
+          "post_id": "beyonce_post_3",
+          "image": "https://picsum.photos/seed/beyonce2/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce2/800/800",
+          "text": "Renaissance 💛",
+          "stat": {
+            "likes": 1614304,
+            "comments": 57467
+          }
+        },
+        {
+          "post_id": "beyonce_post_4",
+          "image": "https://picsum.photos/seed/beyonce3/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce3/800/800",
+          "text": "for the culture",
+          "stat": {
+            "likes": 1692042,
+            "comments": 59780
+          }
+        },
+        {
+          "post_id": "beyonce_post_5",
+          "image": "https://picsum.photos/seed/beyonce4/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce4/800/800",
+          "text": "🐝",
+          "stat": {
+            "likes": 1766955,
+            "comments": 55934
+          }
+        },
+        {
+          "post_id": "beyonce_post_6",
+          "image": "https://picsum.photos/seed/beyonce5/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce5/800/800",
+          "text": "mother ✨",
+          "stat": {
+            "likes": 1163113,
+            "comments": 81217
+          }
+        },
+        {
+          "post_id": "beyonce_post_7",
+          "image": "https://picsum.photos/seed/beyonce6/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce6/800/800",
+          "text": "love on top 💕",
+          "stat": {
+            "likes": 1194059,
+            "comments": 82145
+          }
+        },
+        {
+          "post_id": "beyonce_post_8",
+          "image": "https://picsum.photos/seed/beyonce7/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce7/800/800",
+          "text": "run the world 👑",
+          "stat": {
+            "likes": 1992757,
+            "comments": 69064
+          }
+        },
+        {
+          "post_id": "beyonce_post_9",
+          "image": "https://picsum.photos/seed/beyonce8/800/800",
+          "thumbnail": "https://picsum.photos/seed/beyonce8/800/800",
+          "text": "💫",
+          "stat": {
+            "likes": 2164232,
+            "comments": 47131
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.787,
+        "audience_credibility": 0.859,
         "audience_genders": [
           {
             "code": "MALE",

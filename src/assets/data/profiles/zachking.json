@@ -23,12 +23,103 @@
       "engagement_rate": 0.0043712895377128955,
       "avg_likes": 294642,
       "avg_comments": 11786,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "zachking_post_1",
+          "image": "https://picsum.photos/seed/zachking0/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking0/800/800",
+          "text": "Magic time ✨",
+          "stat": {
+            "likes": 190206,
+            "comments": 10437
+          }
+        },
+        {
+          "post_id": "zachking_post_2",
+          "image": "https://picsum.photos/seed/zachking1/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking1/800/800",
+          "text": "Did you see that? 👀",
+          "stat": {
+            "likes": 216574,
+            "comments": 13183
+          }
+        },
+        {
+          "post_id": "zachking_post_3",
+          "image": "https://picsum.photos/seed/zachking2/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking2/800/800",
+          "text": "New trick ▶️",
+          "stat": {
+            "likes": 411621,
+            "comments": 12163
+          }
+        },
+        {
+          "post_id": "zachking_post_4",
+          "image": "https://picsum.photos/seed/zachking3/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking3/800/800",
+          "text": "Behind the magic 🎩",
+          "stat": {
+            "likes": 395688,
+            "comments": 12237
+          }
+        },
+        {
+          "post_id": "zachking_post_5",
+          "image": "https://picsum.photos/seed/zachking4/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking4/800/800",
+          "text": "How did I do that? 🤯",
+          "stat": {
+            "likes": 255526,
+            "comments": 12956
+          }
+        },
+        {
+          "post_id": "zachking_post_6",
+          "image": "https://picsum.photos/seed/zachking5/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking5/800/800",
+          "text": "Real or fake? 😱",
+          "stat": {
+            "likes": 207562,
+            "comments": 15318
+          }
+        },
+        {
+          "post_id": "zachking_post_7",
+          "image": "https://picsum.photos/seed/zachking6/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking6/800/800",
+          "text": "Magic in real life ✨",
+          "stat": {
+            "likes": 321992,
+            "comments": 14601
+          }
+        },
+        {
+          "post_id": "zachking_post_8",
+          "image": "https://picsum.photos/seed/zachking7/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking7/800/800",
+          "text": "Making the impossible possible 🌟",
+          "stat": {
+            "likes": 204968,
+            "comments": 9138
+          }
+        },
+        {
+          "post_id": "zachking_post_9",
+          "image": "https://picsum.photos/seed/zachking8/800/800",
+          "thumbnail": "https://picsum.photos/seed/zachking8/800/800",
+          "text": "Zach King magic 🪄",
+          "stat": {
+            "likes": 410424,
+            "comments": 12821
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.847,
+        "audience_credibility": 0.733,
         "audience_genders": [
           {
             "code": "MALE",

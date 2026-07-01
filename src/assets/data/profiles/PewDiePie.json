@@ -24,12 +24,103 @@
       "engagement_rate": 0.001317681818181818,
       "avg_likes": 118855,
       "avg_comments": 4754,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "PewDiePie_post_1",
+          "image": "https://picsum.photos/seed/PewDiePie0/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie0/800/800",
+          "text": "bro 💀",
+          "stat": {
+            "likes": 133810,
+            "comments": 3657
+          }
+        },
+        {
+          "post_id": "PewDiePie_post_2",
+          "image": "https://picsum.photos/seed/PewDiePie1/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie1/800/800",
+          "text": "new video up! ▶️",
+          "stat": {
+            "likes": 103176,
+            "comments": 4942
+          }
+        },
+        {
+          "post_id": "PewDiePie_post_3",
+          "image": "https://picsum.photos/seed/PewDiePie2/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie2/800/800",
+          "text": "Minecraft arc 🌿",
+          "stat": {
+            "likes": 112945,
+            "comments": 3938
+          }
+        },
+        {
+          "post_id": "PewDiePie_post_4",
+          "image": "https://picsum.photos/seed/PewDiePie3/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie3/800/800",
+          "text": "bro fist ✊",
+          "stat": {
+            "likes": 128691,
+            "comments": 4202
+          }
+        },
+        {
+          "post_id": "PewDiePie_post_5",
+          "image": "https://picsum.photos/seed/PewDiePie4/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie4/800/800",
+          "text": "this is fine 🔥",
+          "stat": {
+            "likes": 150590,
+            "comments": 4408
+          }
+        },
+        {
+          "post_id": "PewDiePie_post_6",
+          "image": "https://picsum.photos/seed/PewDiePie5/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie5/800/800",
+          "text": "gaming 🎮",
+          "stat": {
+            "likes": 79246,
+            "comments": 5752
+          }
+        },
+        {
+          "post_id": "PewDiePie_post_7",
+          "image": "https://picsum.photos/seed/PewDiePie6/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie6/800/800",
+          "text": "I don't know what I'm doing",
+          "stat": {
+            "likes": 92585,
+            "comments": 4469
+          }
+        },
+        {
+          "post_id": "PewDiePie_post_8",
+          "image": "https://picsum.photos/seed/PewDiePie7/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie7/800/800",
+          "text": "very cool 😎",
+          "stat": {
+            "likes": 132208,
+            "comments": 4500
+          }
+        },
+        {
+          "post_id": "PewDiePie_post_9",
+          "image": "https://picsum.photos/seed/PewDiePie8/800/800",
+          "thumbnail": "https://picsum.photos/seed/PewDiePie8/800/800",
+          "text": "thank you 100 million bros 🤍",
+          "stat": {
+            "likes": 73607,
+            "comments": 4924
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.795,
+        "audience_credibility": 0.8,
         "audience_genders": [
           {
             "code": "MALE",

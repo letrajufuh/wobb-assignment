@@ -24,12 +24,103 @@
       "engagement_rate": 0.0006790434782608695,
       "avg_likes": 102454,
       "avg_comments": 4098,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "checkgate_post_1",
+          "image": "https://picsum.photos/seed/checkgate0/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate0/800/800",
+          "text": "🎵 Baby Shark doo doo doo!",
+          "stat": {
+            "likes": 110397,
+            "comments": 3945
+          }
+        },
+        {
+          "post_id": "checkgate_post_2",
+          "image": "https://picsum.photos/seed/checkgate1/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate1/800/800",
+          "text": "Let's count together! 1️⃣2️⃣3️⃣",
+          "stat": {
+            "likes": 98453,
+            "comments": 4352
+          }
+        },
+        {
+          "post_id": "checkgate_post_3",
+          "image": "https://picsum.photos/seed/checkgate2/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate2/800/800",
+          "text": "Wheels on the bus 🚌",
+          "stat": {
+            "likes": 135729,
+            "comments": 4919
+          }
+        },
+        {
+          "post_id": "checkgate_post_4",
+          "image": "https://picsum.photos/seed/checkgate3/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate3/800/800",
+          "text": "New episode out now! 🌟",
+          "stat": {
+            "likes": 63393,
+            "comments": 3074
+          }
+        },
+        {
+          "post_id": "checkgate_post_5",
+          "image": "https://picsum.photos/seed/checkgate4/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate4/800/800",
+          "text": "Learning is fun! 📚",
+          "stat": {
+            "likes": 140967,
+            "comments": 3419
+          }
+        },
+        {
+          "post_id": "checkgate_post_6",
+          "image": "https://picsum.photos/seed/checkgate5/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate5/800/800",
+          "text": "Colors with Cocomelon 🌈",
+          "stat": {
+            "likes": 75093,
+            "comments": 4443
+          }
+        },
+        {
+          "post_id": "checkgate_post_7",
+          "image": "https://picsum.photos/seed/checkgate6/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate6/800/800",
+          "text": "Sing along! 🎶",
+          "stat": {
+            "likes": 119813,
+            "comments": 2928
+          }
+        },
+        {
+          "post_id": "checkgate_post_8",
+          "image": "https://picsum.photos/seed/checkgate7/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate7/800/800",
+          "text": "ABC song 🔤",
+          "stat": {
+            "likes": 134567,
+            "comments": 3482
+          }
+        },
+        {
+          "post_id": "checkgate_post_9",
+          "image": "https://picsum.photos/seed/checkgate8/800/800",
+          "thumbnail": "https://picsum.photos/seed/checkgate8/800/800",
+          "text": "Bedtime songs 🌙",
+          "stat": {
+            "likes": 78805,
+            "comments": 3083
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.754,
+        "audience_credibility": 0.731,
         "audience_genders": [
           {
             "code": "MALE",

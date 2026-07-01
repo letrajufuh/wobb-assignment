@@ -24,12 +24,103 @@
       "engagement_rate": 0.000014018018018018018,
       "avg_likes": 1276,
       "avg_comments": 51,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "zeemusiccompany_post_1",
+          "image": "https://picsum.photos/seed/zeemusiccompany0/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany0/800/800",
+          "text": "🎵 New song out now!",
+          "stat": {
+            "likes": 1414,
+            "comments": 57
+          }
+        },
+        {
+          "post_id": "zeemusiccompany_post_2",
+          "image": "https://picsum.photos/seed/zeemusiccompany1/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany1/800/800",
+          "text": "Blockbuster track 🔥",
+          "stat": {
+            "likes": 846,
+            "comments": 38
+          }
+        },
+        {
+          "post_id": "zeemusiccompany_post_3",
+          "image": "https://picsum.photos/seed/zeemusiccompany2/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany2/800/800",
+          "text": "Full song link in bio 🎶",
+          "stat": {
+            "likes": 1164,
+            "comments": 66
+          }
+        },
+        {
+          "post_id": "zeemusiccompany_post_4",
+          "image": "https://picsum.photos/seed/zeemusiccompany3/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany3/800/800",
+          "text": "New release! Hit play ▶️",
+          "stat": {
+            "likes": 1178,
+            "comments": 60
+          }
+        },
+        {
+          "post_id": "zeemusiccompany_post_5",
+          "image": "https://picsum.photos/seed/zeemusiccompany4/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany4/800/800",
+          "text": "Chart-topper 🏆",
+          "stat": {
+            "likes": 1251,
+            "comments": 55
+          }
+        },
+        {
+          "post_id": "zeemusiccompany_post_6",
+          "image": "https://picsum.photos/seed/zeemusiccompany5/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany5/800/800",
+          "text": "Listen now 🎧",
+          "stat": {
+            "likes": 1659,
+            "comments": 41
+          }
+        },
+        {
+          "post_id": "zeemusiccompany_post_7",
+          "image": "https://picsum.photos/seed/zeemusiccompany6/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany6/800/800",
+          "text": "New music video 🎬",
+          "stat": {
+            "likes": 1202,
+            "comments": 44
+          }
+        },
+        {
+          "post_id": "zeemusiccompany_post_8",
+          "image": "https://picsum.photos/seed/zeemusiccompany7/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany7/800/800",
+          "text": "Your favourite song 💃",
+          "stat": {
+            "likes": 1040,
+            "comments": 55
+          }
+        },
+        {
+          "post_id": "zeemusiccompany_post_9",
+          "image": "https://picsum.photos/seed/zeemusiccompany8/800/800",
+          "thumbnail": "https://picsum.photos/seed/zeemusiccompany8/800/800",
+          "text": "Weekend playlist sorted 🎵",
+          "stat": {
+            "likes": 1606,
+            "comments": 40
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.8,
+        "audience_credibility": 0.723,
         "audience_genders": [
           {
             "code": "MALE",

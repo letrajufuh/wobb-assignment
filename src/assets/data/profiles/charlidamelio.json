@@ -23,12 +23,103 @@
       "engagement_rate": 0.003524887604367373,
       "avg_likes": 450037,
       "avg_comments": 18001,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "charlidamelio_post_1",
+          "image": "https://picsum.photos/seed/charlidamelio0/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio0/800/800",
+          "text": "dance 🩰",
+          "stat": {
+            "likes": 492884,
+            "comments": 18847
+          }
+        },
+        {
+          "post_id": "charlidamelio_post_2",
+          "image": "https://picsum.photos/seed/charlidamelio1/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio1/800/800",
+          "text": "new video ▶️",
+          "stat": {
+            "likes": 526600,
+            "comments": 19822
+          }
+        },
+        {
+          "post_id": "charlidamelio_post_3",
+          "image": "https://picsum.photos/seed/charlidamelio2/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio2/800/800",
+          "text": "grateful 🤍",
+          "stat": {
+            "likes": 373839,
+            "comments": 23015
+          }
+        },
+        {
+          "post_id": "charlidamelio_post_4",
+          "image": "https://picsum.photos/seed/charlidamelio3/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio3/800/800",
+          "text": "just dancing 💕",
+          "stat": {
+            "likes": 571003,
+            "comments": 18204
+          }
+        },
+        {
+          "post_id": "charlidamelio_post_5",
+          "image": "https://picsum.photos/seed/charlidamelio4/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio4/800/800",
+          "text": "besties 🫶",
+          "stat": {
+            "likes": 613110,
+            "comments": 18664
+          }
+        },
+        {
+          "post_id": "charlidamelio_post_6",
+          "image": "https://picsum.photos/seed/charlidamelio5/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio5/800/800",
+          "text": "trend incoming 🔥",
+          "stat": {
+            "likes": 592046,
+            "comments": 17976
+          }
+        },
+        {
+          "post_id": "charlidamelio_post_7",
+          "image": "https://picsum.photos/seed/charlidamelio6/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio6/800/800",
+          "text": "choreo check ✨",
+          "stat": {
+            "likes": 297449,
+            "comments": 17326
+          }
+        },
+        {
+          "post_id": "charlidamelio_post_8",
+          "image": "https://picsum.photos/seed/charlidamelio7/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio7/800/800",
+          "text": "touring soon 🌍",
+          "stat": {
+            "likes": 388188,
+            "comments": 12846
+          }
+        },
+        {
+          "post_id": "charlidamelio_post_9",
+          "image": "https://picsum.photos/seed/charlidamelio8/800/800",
+          "thumbnail": "https://picsum.photos/seed/charlidamelio8/800/800",
+          "text": "thank u for everything 🤍",
+          "stat": {
+            "likes": 351202,
+            "comments": 21998
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.783,
+        "audience_credibility": 0.837,
         "audience_genders": [
           {
             "code": "MALE",

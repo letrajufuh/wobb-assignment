@@ -23,12 +23,103 @@
       "engagement_rate": 0.004878014666174486,
       "avg_likes": 1505973,
       "avg_comments": 60239,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "arianagrande_post_1",
+          "image": "https://picsum.photos/seed/arianagrande0/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande0/800/800",
+          "text": "💕",
+          "stat": {
+            "likes": 984943,
+            "comments": 65379
+          }
+        },
+        {
+          "post_id": "arianagrande_post_2",
+          "image": "https://picsum.photos/seed/arianagrande1/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande1/800/800",
+          "text": "thank u",
+          "stat": {
+            "likes": 1742807,
+            "comments": 68850
+          }
+        },
+        {
+          "post_id": "arianagrande_post_3",
+          "image": "https://picsum.photos/seed/arianagrande2/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande2/800/800",
+          "text": "forever grateful 🤍",
+          "stat": {
+            "likes": 1888752,
+            "comments": 67062
+          }
+        },
+        {
+          "post_id": "arianagrande_post_4",
+          "image": "https://picsum.photos/seed/arianagrande3/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande3/800/800",
+          "text": "✨",
+          "stat": {
+            "likes": 1159209,
+            "comments": 57981
+          }
+        },
+        {
+          "post_id": "arianagrande_post_5",
+          "image": "https://picsum.photos/seed/arianagrande4/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande4/800/800",
+          "text": "7 rings forever",
+          "stat": {
+            "likes": 1974068,
+            "comments": 43599
+          }
+        },
+        {
+          "post_id": "arianagrande_post_6",
+          "image": "https://picsum.photos/seed/arianagrande5/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande5/800/800",
+          "text": "new era 🌙",
+          "stat": {
+            "likes": 1839937,
+            "comments": 67228
+          }
+        },
+        {
+          "post_id": "arianagrande_post_7",
+          "image": "https://picsum.photos/seed/arianagrande6/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande6/800/800",
+          "text": "missing you all",
+          "stat": {
+            "likes": 1547762,
+            "comments": 46128
+          }
+        },
+        {
+          "post_id": "arianagrande_post_8",
+          "image": "https://picsum.photos/seed/arianagrande7/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande7/800/800",
+          "text": "thank u, next 💋",
+          "stat": {
+            "likes": 1003813,
+            "comments": 66605
+          }
+        },
+        {
+          "post_id": "arianagrande_post_9",
+          "image": "https://picsum.photos/seed/arianagrande8/800/800",
+          "thumbnail": "https://picsum.photos/seed/arianagrande8/800/800",
+          "text": "🫶",
+          "stat": {
+            "likes": 1016227,
+            "comments": 61742
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.769,
+        "audience_credibility": 0.78,
         "audience_genders": [
           {
             "code": "MALE",

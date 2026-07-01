@@ -23,12 +23,103 @@
       "engagement_rate": 0.00686589775281529,
       "avg_likes": 2838952,
       "avg_comments": 113558,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "leomessi_post_1",
+          "image": "https://picsum.photos/seed/leomessi0/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi0/800/800",
+          "text": "🏆",
+          "stat": {
+            "likes": 3035373,
+            "comments": 121802
+          }
+        },
+        {
+          "post_id": "leomessi_post_2",
+          "image": "https://picsum.photos/seed/leomessi1/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi1/800/800",
+          "text": "Un sueño cumplido. Gracias a todos.",
+          "stat": {
+            "likes": 1823282,
+            "comments": 129046
+          }
+        },
+        {
+          "post_id": "leomessi_post_3",
+          "image": "https://picsum.photos/seed/leomessi2/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi2/800/800",
+          "text": "Trabajando duro cada día 💪",
+          "stat": {
+            "likes": 1827307,
+            "comments": 87623
+          }
+        },
+        {
+          "post_id": "leomessi_post_4",
+          "image": "https://picsum.photos/seed/leomessi3/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi3/800/800",
+          "text": "¡Vamos! 🔥",
+          "stat": {
+            "likes": 2231767,
+            "comments": 108720
+          }
+        },
+        {
+          "post_id": "leomessi_post_5",
+          "image": "https://picsum.photos/seed/leomessi4/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi4/800/800",
+          "text": "Con mi familia 🤍",
+          "stat": {
+            "likes": 2664703,
+            "comments": 117656
+          }
+        },
+        {
+          "post_id": "leomessi_post_6",
+          "image": "https://picsum.photos/seed/leomessi5/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi5/800/800",
+          "text": "El fútbol es mi vida.",
+          "stat": {
+            "likes": 2987450,
+            "comments": 128139
+          }
+        },
+        {
+          "post_id": "leomessi_post_7",
+          "image": "https://picsum.photos/seed/leomessi6/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi6/800/800",
+          "text": "Gracias por el apoyo.",
+          "stat": {
+            "likes": 2651326,
+            "comments": 80533
+          }
+        },
+        {
+          "post_id": "leomessi_post_8",
+          "image": "https://picsum.photos/seed/leomessi7/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi7/800/800",
+          "text": "🐐",
+          "stat": {
+            "likes": 2423934,
+            "comments": 107804
+          }
+        },
+        {
+          "post_id": "leomessi_post_9",
+          "image": "https://picsum.photos/seed/leomessi8/800/800",
+          "thumbnail": "https://picsum.photos/seed/leomessi8/800/800",
+          "text": "Preparando el próximo partido.",
+          "stat": {
+            "likes": 2352366,
+            "comments": 135437
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.728,
+        "audience_credibility": 0.787,
         "audience_genders": [
           {
             "code": "MALE",

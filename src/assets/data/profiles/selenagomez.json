@@ -23,12 +23,103 @@
       "engagement_rate": 0.006108008068265291,
       "avg_likes": 2122922,
       "avg_comments": 84917,
-      "top_posts": []
+      "top_posts": [
+        {
+          "post_id": "selenagomez_post_1",
+          "image": "https://picsum.photos/seed/selenagomez0/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez0/800/800",
+          "text": "so grateful 🤍",
+          "stat": {
+            "likes": 2834534,
+            "comments": 67181
+          }
+        },
+        {
+          "post_id": "selenagomez_post_2",
+          "image": "https://picsum.photos/seed/selenagomez1/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez1/800/800",
+          "text": "rare beauty update 💄",
+          "stat": {
+            "likes": 1497786,
+            "comments": 89195
+          }
+        },
+        {
+          "post_id": "selenagomez_post_3",
+          "image": "https://picsum.photos/seed/selenagomez2/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez2/800/800",
+          "text": "mental health matters",
+          "stat": {
+            "likes": 2364456,
+            "comments": 70629
+          }
+        },
+        {
+          "post_id": "selenagomez_post_4",
+          "image": "https://picsum.photos/seed/selenagomez3/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez3/800/800",
+          "text": "love you all 🙏",
+          "stat": {
+            "likes": 2527528,
+            "comments": 98059
+          }
+        },
+        {
+          "post_id": "selenagomez_post_5",
+          "image": "https://picsum.photos/seed/selenagomez4/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez4/800/800",
+          "text": "behind the scenes ✨",
+          "stat": {
+            "likes": 2443544,
+            "comments": 103529
+          }
+        },
+        {
+          "post_id": "selenagomez_post_6",
+          "image": "https://picsum.photos/seed/selenagomez5/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez5/800/800",
+          "text": "grateful for every moment",
+          "stat": {
+            "likes": 2016802,
+            "comments": 105911
+          }
+        },
+        {
+          "post_id": "selenagomez_post_7",
+          "image": "https://picsum.photos/seed/selenagomez6/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez6/800/800",
+          "text": "new music soon 🎵",
+          "stat": {
+            "likes": 1341031,
+            "comments": 81037
+          }
+        },
+        {
+          "post_id": "selenagomez_post_8",
+          "image": "https://picsum.photos/seed/selenagomez7/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez7/800/800",
+          "text": "rare 💕",
+          "stat": {
+            "likes": 2451323,
+            "comments": 96529
+          }
+        },
+        {
+          "post_id": "selenagomez_post_9",
+          "image": "https://picsum.photos/seed/selenagomez8/800/800",
+          "thumbnail": "https://picsum.photos/seed/selenagomez8/800/800",
+          "text": "you are not alone 🤍",
+          "stat": {
+            "likes": 1459877,
+            "comments": 85485
+          }
+        }
+      ]
     },
     "audience_followers": {
       "success": true,
       "data": {
-        "audience_credibility": 0.807,
+        "audience_credibility": 0.851,
         "audience_genders": [
           {
             "code": "MALE",
