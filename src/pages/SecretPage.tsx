@@ -15,7 +15,9 @@ The other task was filling audience demographics for 24 missing profiles. Copy-p
   },
   {
     q: "What would you build next if you had more time?",
-    a: `First, a real API layer — the static JSON is fine for a demo but the shortlist feature we built is step one of a workflow that currently lives in brand teams' spreadsheets. Step two: AI-assisted matching — paste in a brand brief and get ranked creator recommendations with a rationale. Step three: campaign tracking — once you add someone to your list, did they actually post? What was the reach? Was the engagement real? The "Add to List" button is the beginning of a workflow, not the end of one.`,
+    a: `I'm currently doing an internship alongside this assignment, so most of the work happened late at night after wrapping up my internship work. With the time I had, I focused on fixing the important bugs, building the shortlist feature, and making sure everything actually worked instead of trying to cram in more features.
+
+If I had more time, I'd mainly do two things. First, I'd spend more time on the UI because I think it could look and feel a lot better than it does right now. Second, I'd replace the static JSON with a proper API and turn the shortlist into a full workflow with AI-powered creator matching and campaign tracking. Right now, "Add to List" is just the beginning. I wanted it to become the starting point of the whole campaign flow.`,
   },
   {
     q: "What made you want to work at Wobb specifically?",
