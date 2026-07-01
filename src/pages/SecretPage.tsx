@@ -4,23 +4,23 @@ import { useReveal } from "@/hooks/useReveal";
 
 const QA = [
   {
-    q: "What made this feel different from other take-home assignments?",
+    q: "What made this feel different from other take-home assignments I've done?",
     a: `Most take-home assignments just throw a broken todo app at you and call it a day. Wobb handed me a broken influencer discovery platform with real-looking data, bugs that weren't obvious, and an "Add to List" button that literally did nothing. Felt less like an assignment and more like getting dropped into a team mid-sprint. First fix what's broken, then build on top of it. Way closer to what the actual job feels like.`,
   },
   {
-    q: "What specific problem did you enjoy solving the most?",
-    a: `Three YouTube profiles — Vlad and Niki, Kids Diana Show, and Like Nastya — had no username field in the data. Every click on those cards quietly routed to /profile/undefined. Easy to miss unless you happened to open those exact profiles. Tracked it down through the TypeScript types, found the API treated username as optional while the app assumed it always existed, then fixed it with a username → handle → user_id fallback. Probably a 20-minute fix, but it felt like proper debugging instead of guessing.
+    q: "What specific problem did I find most interesting to work through?",
+    a: `Three YouTube profiles — Vlad and Niki, Kids Diana Show, and Like Nastya — had no username field in the data. Every click on those cards quietly routed to /profile/undefined. Easy to miss unless you opened those exact profiles. I spotted it while reviewing the TypeScript types with Claude — the API treated username as optional but the app assumed it always existed. The fix was a username → handle → user_id fallback. Simple once you know what's wrong.
 
-The other task was filling audience demographics for 24 missing profiles. Copy-pasting fake percentages would've been easy, but it would've looked wrong immediately. Beyoncé's audience isn't the same as T-Series', and neither looks like Cocomelon's. Each profile needed demographics that actually matched the creator instead of a generic template.`,
+The other thing was generating demographics for 24 missing profiles. I used AI to help build them out, but the judgment call was making sure each profile actually made sense. Beyoncé's audience isn't the same as T-Series', and neither looks like Cocomelon's. Getting that right required thinking about who actually watches each creator, not just running the same template 24 times.`,
   },
   {
-    q: "What would you build next if you had more time?",
+    q: "What would I build next if I had more time?",
     a: `I'm currently doing an internship alongside this assignment, so most of the work happened late at night after wrapping up my internship work. With the time I had, I focused on fixing the important bugs, building the shortlist feature, and making sure everything actually worked instead of trying to cram in more features.
 
 If I had more time, I'd mainly do two things. First, I'd spend more time on the UI because I think it could look and feel a lot better than it does right now. Second, I'd replace the static JSON with a proper API and turn the shortlist into a full workflow with AI-powered creator matching and campaign tracking. Right now, "Add to List" is just the beginning. I wanted it to become the starting point of the whole campaign flow.`,
   },
   {
-    q: "What made you want to work at Wobb specifically?",
+    q: "What made me want to work at Wobb specifically?",
     a: `The assignment itself. A company that writes a well-crafted take-home — with realistic data, subtle intentional bugs, and genuine room to redesign rather than just fix — is a company where people think carefully about their work. Most internship tests are checkbox exercises. This one felt like a preview of the actual job. That's rare enough to notice, and rare enough to want to be part of.`,
   },
 ];
