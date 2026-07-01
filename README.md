@@ -2,7 +2,7 @@
 
 A polished influencer discovery tool built on the Wobb.ai frontend assignment. Search, filter, and shortlist top creators across Instagram, YouTube, and TikTok.
 
-> **Live demo:** _Add Vercel/Netlify URL here after deployment_
+> **Live demo:** https://wobb-assignment-blue.vercel.app/
 
 ---
 
