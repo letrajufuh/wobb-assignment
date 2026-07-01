@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import { useListStore } from "@/store/listStore";
 import { Avatar } from "@/components/ui/Avatar";
 import { PlatformBadge } from "@/components/ui/PlatformBadge";
@@ -8,23 +9,46 @@ import type { ListItem } from "@/types";
 
 const FOCUSABLE = 'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
 
+function exportCSV(items: ListItem[]) {
+  const header = "Username,Full Name,Platform,Followers,Verified";
+  const rows = items.map((i) =>
+    [`@${i.username}`, `"${i.fullname}"`, i.platform, i.followers, i.is_verified].join(",")
+  );
+  const csv = [header, ...rows].join("\n");
+  const url = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "influencer-shortlist.csv";
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
 interface SelectedListProps {
   isOpen: boolean;
   onClose: () => void;
 }
 
-function ListEntry({ item, onRemove }: { item: ListItem; onRemove: () => void }) {
+function ListEntry({ item, onRemove, onNavigate }: { item: ListItem; onRemove: () => void; onNavigate: () => void }) {
   return (
     <div className="flex items-center gap-3 py-3 border-b border-[var(--border)] last:border-0">
-      <Avatar src={item.picture} alt={`${item.fullname} profile picture`} name={item.fullname} size="sm" />
-      <div className="flex-1 min-w-0 text-left">
-        <div className="font-medium text-sm text-[var(--text-h)] truncate">@{item.username}</div>
-        <div className="text-xs text-[var(--text)] truncate">{item.fullname}</div>
-        <div className="flex items-center gap-1.5 mt-0.5">
-          <PlatformBadge platform={item.platform} />
-          <span className="text-[10px] text-[var(--text)]">{formatFollowers(item.followers)} followers</span>
+      <Link
+        to={`/profile/${item.username}?platform=${item.platform}`}
+        onClick={onNavigate}
+        className="flex items-center gap-3 flex-1 min-w-0 no-underline group"
+        aria-label={`View ${item.fullname}'s profile`}
+      >
+        <Avatar src={item.picture} alt={`${item.fullname} profile picture`} name={item.fullname} size="sm" />
+        <div className="flex-1 min-w-0 text-left">
+          <div className="font-medium text-sm text-[var(--text-h)] truncate group-hover:text-[var(--iris)] transition-colors duration-150">
+            @{item.username}
+          </div>
+          <div className="text-xs text-[var(--text)] truncate">{item.fullname}</div>
+          <div className="flex items-center gap-1.5 mt-0.5">
+            <PlatformBadge platform={item.platform} />
+            <span className="text-[10px] text-[var(--text)]">{formatFollowers(item.followers)} followers</span>
+          </div>
         </div>
-      </div>
+      </Link>
       <button
         onClick={onRemove}
         aria-label={`Remove ${item.fullname} from list`}
@@ -160,14 +184,21 @@ export function SelectedList({ isOpen, onClose }: SelectedListProps) {
           ) : (
             items.map((item) => (
               <div key={item.user_id} className="list-entry">
-                <ListEntry item={item} onRemove={() => removeItem(item.user_id)} />
+                <ListEntry item={item} onRemove={() => removeItem(item.user_id)} onNavigate={onClose} />
               </div>
             ))
           )}
         </div>
 
         {items.length > 0 && (
-          <div className="px-5 py-4 border-t border-[var(--border)]">
+          <div className="px-5 py-4 border-t border-[var(--border)] flex flex-col gap-2">
+            <button
+              onClick={() => exportCSV(items)}
+              style={{ borderRadius: "64px", fontFamily: "var(--font-disp)", fontSize: "11px", letterSpacing: "-0.02em" }}
+              className="w-full py-2.5 uppercase bg-[var(--accent)] text-white border border-[var(--accent)] hover:bg-black transition-colors duration-150"
+            >
+              Export CSV
+            </button>
             <button
               onClick={clearList}
               style={{ borderRadius: "64px", fontFamily: "var(--font-disp)", fontSize: "11px", letterSpacing: "-0.02em" }}

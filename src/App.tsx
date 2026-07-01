@@ -1,4 +1,5 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { Toaster } from "sonner";
 import { HomePage } from "@/pages/HomePage";
 import { AboutPage } from "@/pages/AboutPage";
 import { ExplorePage } from "@/pages/ExplorePage";
@@ -13,6 +14,19 @@ function App() {
   return (
     <BrowserRouter>
       <Cursor />
+      <Toaster
+        position="bottom-right"
+        toastOptions={{
+          style: {
+            fontFamily: "var(--font-sans)",
+            fontSize: "13px",
+            borderRadius: "40px",
+            border: "1px solid var(--border)",
+            background: "var(--card-bg)",
+            color: "var(--text-h)",
+          },
+        }}
+      />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<AboutPage />} />

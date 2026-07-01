@@ -18,6 +18,7 @@ import type {
   ProfileDetailResponse,
   TopPost,
 } from "@/types";
+import { toast } from "sonner";
 import { formatEngagementRate, formatFollowers } from "@/utils/formatters";
 import { loadProfileByUsername } from "@/utils/profileLoader";
 import { extractProfiles } from "@/utils/dataHelpers";
@@ -355,6 +356,7 @@ export function ProfileDetailPage() {
   const handleListToggle = () => {
     if (inList) {
       removeItem(user.user_id);
+      toast(`Removed ${user.fullname} from list`);
     } else {
       const item: ListItem = {
         user_id: user.user_id,
@@ -366,6 +368,7 @@ export function ProfileDetailPage() {
         is_verified: user.is_verified,
       };
       addItem(item);
+      toast.success(`Added ${user.fullname} to list`);
     }
   };
 

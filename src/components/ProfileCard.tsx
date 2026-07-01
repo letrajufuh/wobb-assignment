@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { toast } from "sonner";
 import type { Platform, UserProfileSummary, ListItem } from "@/types";
 import { useListStore } from "@/store/listStore";
 import { Avatar } from "@/components/ui/Avatar";
@@ -22,6 +23,7 @@ export function ProfileCard({ profile, platform }: ProfileCardProps) {
     e.preventDefault();
     if (inList) {
       removeItem(profile.user_id);
+      toast(`Removed ${profile.fullname} from list`);
     } else {
       const item: ListItem = {
         user_id: profile.user_id,
@@ -33,6 +35,7 @@ export function ProfileCard({ profile, platform }: ProfileCardProps) {
         is_verified: profile.is_verified,
       };
       addItem(item);
+      toast.success(`Added ${profile.fullname} to list`);
     }
   };
 
