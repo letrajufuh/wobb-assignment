@@ -1,0 +1,96 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "youtube",
+      "user_id": "UCvlE5gTbOvjiolFlEm-c_Ow",
+      "handle": "VladandNiki",
+      "url": "https://www.youtube.com/channel/UCvlE5gTbOvjiolFlEm-c_Ow",
+      "picture": "https://yt3.googleusercontent.com/RlnpUc0SBCmYvseTqUqAfYeyHw0nHcmqQIVS0vMcTKpk3gQAY0ZZY1JpUxxjLPAYROhDYKub=s480-c-k-c0x00ffffff-no-rj",
+      "fullname": "Vlad and Niki",
+      "description": "Vlad and Niki — fun stories and adventures for kids!",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 126000000,
+      "posts_count": 680,
+      "engagements": 34281,
+      "engagement_rate": 0.0002720714285714286,
+      "avg_likes": 28110,
+      "avg_comments": 1124,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.837,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.43
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.57
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.04
+          },
+          {
+            "code": "18-24",
+            "weight": 0.22
+          },
+          {
+            "code": "25-34",
+            "weight": 0.48
+          },
+          {
+            "code": "35-44",
+            "weight": 0.2
+          },
+          {
+            "code": "45+",
+            "weight": 0.06
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.18
+            },
+            {
+              "name": "Russia",
+              "code": "RU",
+              "weight": 0.14
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.06
+            },
+            {
+              "name": "Brazil",
+              "code": "BR",
+              "weight": 0.05
+            },
+            {
+              "name": "India",
+              "code": "IN",
+              "weight": 0.05
+            }
+          ]
+        }
+      }
+    }
+  }
+}

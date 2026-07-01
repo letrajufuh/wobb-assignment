@@ -1,0 +1,96 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "tiktok",
+      "user_id": "6727327145951183878",
+      "username": "willsmith",
+      "url": "https://www.tiktok.com/share/user/6727327145951183878",
+      "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QaA0lwJ%2B7AvoxtJKlEuzU8RZC78ehYBtaTYOSfFVCKJikUl7RxRA5xxPd0U8i6n293nRqjnobWsF%2FyRm7mgPYbXYiYBp6H1ot8TA2i12OZMES%2FGfIvCb4BWfDz3VLG%2Fwfg%3D%3D",
+      "fullname": "Will Smith",
+      "description": "Storyteller. Entrepreneur. On a mission to inspire. 🔥",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 75300000,
+      "posts_count": 370,
+      "engagements": 125052,
+      "engagement_rate": 0.0016607171314741037,
+      "avg_likes": 102543,
+      "avg_comments": 4102,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.762,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.55
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.45
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.09
+          },
+          {
+            "code": "18-24",
+            "weight": 0.4
+          },
+          {
+            "code": "25-34",
+            "weight": 0.32
+          },
+          {
+            "code": "35-44",
+            "weight": 0.14
+          },
+          {
+            "code": "45+",
+            "weight": 0.05
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.34
+            },
+            {
+              "name": "India",
+              "code": "IN",
+              "weight": 0.08
+            },
+            {
+              "name": "Brazil",
+              "code": "BR",
+              "weight": 0.07
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.06
+            },
+            {
+              "name": "Mexico",
+              "code": "MX",
+              "weight": 0.04
+            }
+          ]
+        }
+      }
+    }
+  }
+}

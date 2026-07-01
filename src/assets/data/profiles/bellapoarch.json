@@ -1,0 +1,96 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "tiktok",
+      "user_id": "6748458643983238149",
+      "username": "bellapoarch",
+      "url": "https://www.tiktok.com/share/user/6748458643983238149",
+      "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QSCMaxxBuDuVcQlJY8X8h9vqTqkZLQyMnqcWX9I4IhQ3KrJXiRxujMSsHUHl4mFsrQ9sg%2BalAq2EdG88JTzBHoOZ8o%2F40zRljnm3HdFDumlq%2BdoCXWi2ojcWxeRIfm7l%2FA%3D%3D",
+      "fullname": "Bella Poarch",
+      "description": "Singer & Creator 🎵 bella poarch everywhere",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 94500000,
+      "posts_count": 410,
+      "engagements": 731630,
+      "engagement_rate": 0.007742116402116402,
+      "avg_likes": 599937,
+      "avg_comments": 23997,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.86,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.44
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.56
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.18
+          },
+          {
+            "code": "18-24",
+            "weight": 0.55
+          },
+          {
+            "code": "25-34",
+            "weight": 0.2
+          },
+          {
+            "code": "35-44",
+            "weight": 0.05
+          },
+          {
+            "code": "45+",
+            "weight": 0.02
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.3
+            },
+            {
+              "name": "Philippines",
+              "code": "PH",
+              "weight": 0.12
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.05
+            },
+            {
+              "name": "Brazil",
+              "code": "BR",
+              "weight": 0.05
+            },
+            {
+              "name": "Canada",
+              "code": "CA",
+              "weight": 0.04
+            }
+          ]
+        }
+      }
+    }
+  }
+}

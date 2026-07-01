@@ -1,0 +1,97 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "youtube",
+      "user_id": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+      "username": "PewDiePie",
+      "handle": "PewDiePie",
+      "url": "https://www.youtube.com/channel/UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+      "picture": "https://yt3.googleusercontent.com/5oUY3tashyxfqsjO5SGhjT4dus8FkN9CsAHwXWISFrdPYii1FudD4ICtLfuCw6-THJsJbgoY=s480-c-k-c0x00ffffff-no-rj",
+      "fullname": "PewDiePie",
+      "description": "I make videos. Subscribe? 👊",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 110000000,
+      "posts_count": 4600,
+      "engagements": 144945,
+      "engagement_rate": 0.001317681818181818,
+      "avg_likes": 118855,
+      "avg_comments": 4754,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.795,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.78
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.22
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.16
+          },
+          {
+            "code": "18-24",
+            "weight": 0.55
+          },
+          {
+            "code": "25-34",
+            "weight": 0.22
+          },
+          {
+            "code": "35-44",
+            "weight": 0.05
+          },
+          {
+            "code": "45+",
+            "weight": 0.02
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.2
+            },
+            {
+              "name": "India",
+              "code": "IN",
+              "weight": 0.1
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.08
+            },
+            {
+              "name": "Brazil",
+              "code": "BR",
+              "weight": 0.06
+            },
+            {
+              "name": "Sweden",
+              "code": "SE",
+              "weight": 0.05
+            }
+          ]
+        }
+      }
+    }
+  }
+}

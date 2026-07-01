@@ -1,0 +1,96 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "tiktok",
+      "user_id": "131039763028930560",
+      "username": "domelipa",
+      "url": "https://www.tiktok.com/share/user/131039763028930560",
+      "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QaA0lwJ%2B7AvoxtJKlEuzU8RZC78ehYBtaTYOSfFVCKJi7S%2F2W8838Qu7nciOi%2F6HV%2FoeMK6L4nArl0Jkfv4a6ro1LwGcKUgb24Y6EQlZIKnwS%2FGfIvCb4BWfDz3VLG%2Fwfg%3D%3D",
+      "fullname": "domelipa",
+      "description": "Singer 🦁 @domusicofficial | everywhere as Domi",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 75900000,
+      "posts_count": 1450,
+      "engagements": 1010381,
+      "engagement_rate": 0.013312002635046113,
+      "avg_likes": 828512,
+      "avg_comments": 33140,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.767,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.39
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.61
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.19
+          },
+          {
+            "code": "18-24",
+            "weight": 0.53
+          },
+          {
+            "code": "25-34",
+            "weight": 0.21
+          },
+          {
+            "code": "35-44",
+            "weight": 0.05
+          },
+          {
+            "code": "45+",
+            "weight": 0.02
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "Mexico",
+              "code": "MX",
+              "weight": 0.28
+            },
+            {
+              "name": "Colombia",
+              "code": "CO",
+              "weight": 0.12
+            },
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.1
+            },
+            {
+              "name": "Argentina",
+              "code": "AR",
+              "weight": 0.08
+            },
+            {
+              "name": "Spain",
+              "code": "ES",
+              "weight": 0.06
+            }
+          ]
+        }
+      }
+    }
+  }
+}

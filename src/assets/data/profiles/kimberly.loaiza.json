@@ -1,0 +1,96 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "tiktok",
+      "user_id": "6596805238354558982",
+      "username": "kimberly.loaiza",
+      "url": "https://www.tiktok.com/share/user/6596805238354558982",
+      "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QaA0lwJ%2B7AvoxtJKlEuzU8RZC78ehYBtaTYOSfFVCKJiuRyW3rCN%2FmwHCZAr8kExfko4RhNTsVooTgPanYV%2FUCgDxM47QGzt0SmzcF4PBrKtS%2FGfIvCb4BWfDz3VLG%2Fwfg%3D%3D",
+      "fullname": "Kimberly Loaiza",
+      "description": "Tu Lindura Mayor 🦋 Singer. Content creator. Mom.",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 82300000,
+      "posts_count": 3200,
+      "engagements": 1469721,
+      "engagement_rate": 0.01785809234507898,
+      "avg_likes": 1205171,
+      "avg_comments": 48207,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.859,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.34
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.66
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.2
+          },
+          {
+            "code": "18-24",
+            "weight": 0.52
+          },
+          {
+            "code": "25-34",
+            "weight": 0.2
+          },
+          {
+            "code": "35-44",
+            "weight": 0.06
+          },
+          {
+            "code": "45+",
+            "weight": 0.02
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "Mexico",
+              "code": "MX",
+              "weight": 0.35
+            },
+            {
+              "name": "Colombia",
+              "code": "CO",
+              "weight": 0.1
+            },
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.09
+            },
+            {
+              "name": "Argentina",
+              "code": "AR",
+              "weight": 0.07
+            },
+            {
+              "name": "Peru",
+              "code": "PE",
+              "weight": 0.06
+            }
+          ]
+        }
+      }
+    }
+  }
+}

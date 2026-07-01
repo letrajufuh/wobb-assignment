@@ -1,0 +1,97 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "youtube",
+      "user_id": "UCFFbwnve3yF62-tVXkTyHqg",
+      "username": "zeemusiccompany",
+      "handle": "zeemusiccompany",
+      "url": "https://www.youtube.com/channel/UCFFbwnve3yF62-tVXkTyHqg",
+      "picture": "https://yt3.googleusercontent.com/5ozNNrQBUJY8TPt2BYo6fEL-07ilkWHVedWCGFjtvuHU0aYrg1Iop-LJvprodA1_9-MTv7G_YA=s480-c-k-c0x00ffffff-no-rj",
+      "fullname": "Zee Music Company",
+      "description": "The best of Bollywood and regional music. 🎵",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 111000000,
+      "posts_count": 18000,
+      "engagements": 1556,
+      "engagement_rate": 0.000014018018018018018,
+      "avg_likes": 1276,
+      "avg_comments": 51,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.8,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.54
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.46
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.11
+          },
+          {
+            "code": "18-24",
+            "weight": 0.4
+          },
+          {
+            "code": "25-34",
+            "weight": 0.31
+          },
+          {
+            "code": "35-44",
+            "weight": 0.12
+          },
+          {
+            "code": "45+",
+            "weight": 0.06
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "India",
+              "code": "IN",
+              "weight": 0.68
+            },
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.05
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.04
+            },
+            {
+              "name": "Pakistan",
+              "code": "PK",
+              "weight": 0.04
+            },
+            {
+              "name": "Canada",
+              "code": "CA",
+              "weight": 0.02
+            }
+          ]
+        }
+      }
+    }
+  }
+}

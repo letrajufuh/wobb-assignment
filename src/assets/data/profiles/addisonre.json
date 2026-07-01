@@ -1,0 +1,96 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "tiktok",
+      "user_id": "6703550784929793030",
+      "username": "addisonre",
+      "url": "https://www.tiktok.com/share/user/6703550784929793030",
+      "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QaA0lwJ%2B7AvoxtJKlEuzU8RZC78ehYBtaTYOSfFVCKJi%2BDVBhSRyFL08LuSDGfZzLzRZORFHXE6wIKw2XbAJTtO8wwLm%2BzxIE5LHyriJ3N9sS%2FGfIvCb4BWfDz3VLG%2Fwfg%3D%3D",
+      "fullname": "Addison Rae",
+      "description": "LA 🌴 @item.beauty | dancer turned creator",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 88807158,
+      "posts_count": 1800,
+      "engagements": 242750,
+      "engagement_rate": 0.002733450832870927,
+      "avg_likes": 199055,
+      "avg_comments": 7962,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.809,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.36
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.64
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.22
+          },
+          {
+            "code": "18-24",
+            "weight": 0.54
+          },
+          {
+            "code": "25-34",
+            "weight": 0.18
+          },
+          {
+            "code": "35-44",
+            "weight": 0.04
+          },
+          {
+            "code": "45+",
+            "weight": 0.02
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.45
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.07
+            },
+            {
+              "name": "Canada",
+              "code": "CA",
+              "weight": 0.05
+            },
+            {
+              "name": "Brazil",
+              "code": "BR",
+              "weight": 0.05
+            },
+            {
+              "name": "Australia",
+              "code": "AU",
+              "weight": 0.03
+            }
+          ]
+        }
+      }
+    }
+  }
+}

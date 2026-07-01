@@ -1,0 +1,97 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "youtube",
+      "user_id": "UCpEhnqL0y41EpW2TvWAHD7Q",
+      "username": "setindia",
+      "handle": "SETIndia",
+      "url": "https://www.youtube.com/channel/UCpEhnqL0y41EpW2TvWAHD7Q",
+      "picture": "https://yt3.googleusercontent.com/eu051krrRNQMMi5h6ynfnvhFJzxzSKulJQ42g5v72MQ9Bvv8KdpNIa6yM-0iGpnDgSF0itAD=s480-c-k-c0x00ffffff-no-rj",
+      "fullname": "SET India",
+      "description": "India's No. 1 Hindi GEC — Sony Entertainment Television.",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 178000000,
+      "posts_count": 145000,
+      "engagements": 357,
+      "engagement_rate": 0.0000020056179775280897,
+      "avg_likes": 293,
+      "avg_comments": 12,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.807,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.58
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.42
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.09
+          },
+          {
+            "code": "18-24",
+            "weight": 0.35
+          },
+          {
+            "code": "25-34",
+            "weight": 0.32
+          },
+          {
+            "code": "35-44",
+            "weight": 0.16
+          },
+          {
+            "code": "45+",
+            "weight": 0.08
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "India",
+              "code": "IN",
+              "weight": 0.72
+            },
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.05
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.03
+            },
+            {
+              "name": "Pakistan",
+              "code": "PK",
+              "weight": 0.03
+            },
+            {
+              "name": "Canada",
+              "code": "CA",
+              "weight": 0.02
+            }
+          ]
+        }
+      }
+    }
+  }
+}

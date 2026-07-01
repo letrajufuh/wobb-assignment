@@ -1,0 +1,96 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "instagram",
+      "user_id": "460563723",
+      "username": "selenagomez",
+      "url": "https://www.instagram.com/selenagomez/",
+      "picture": "https://imgp.sptds.icu/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDZ%2Fuc3eREMYRmlucP5lauWcQzXOTFjHE%2B9wtHRIjJAev5ownCDBc6aBxuq9xEro2BoJzaduW8w1Ea4dCD8iPmR0gNlJUwVYqIiahjW32e%2BqWA%3D%3D",
+      "fullname": "Selena Gomez",
+      "description": "Founder @rarebeauty 🤍 Mental health advocate. Rare Impact Fund.",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 423858150,
+      "posts_count": 1820,
+      "engagements": 2588929,
+      "engagement_rate": 0.006108008068265291,
+      "avg_likes": 2122922,
+      "avg_comments": 84917,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.807,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.38
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.62
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.18
+          },
+          {
+            "code": "18-24",
+            "weight": 0.52
+          },
+          {
+            "code": "25-34",
+            "weight": 0.22
+          },
+          {
+            "code": "35-44",
+            "weight": 0.06
+          },
+          {
+            "code": "45+",
+            "weight": 0.02
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.28
+            },
+            {
+              "name": "Brazil",
+              "code": "BR",
+              "weight": 0.1
+            },
+            {
+              "name": "Mexico",
+              "code": "MX",
+              "weight": 0.08
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.05
+            },
+            {
+              "name": "India",
+              "code": "IN",
+              "weight": 0.04
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "tiktok",
+      "user_id": "68616495085350913",
+      "username": "zachking",
+      "url": "https://www.tiktok.com/share/user/68616495085350913",
+      "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QaD1Z6ujEs9fS8Aa10L%2B0D9PSnwGULyUDZKTdiD0Vp6pxpbk%2FPQaHD7NTqKqI9CLXuu%2BsK4zB%2F0d3EUPh5epJtxGt05XyJ7Bx5UZKkv9WCBkQV8ZLS2lamc1JGozAZlmzQ%3D%3D",
+      "fullname": "Zach King",
+      "description": "Making people believe in magic ✨",
+      "is_verified": true,
+      "is_hidden": false,
+      "followers": 82200000,
+      "posts_count": 920,
+      "engagements": 359320,
+      "engagement_rate": 0.0043712895377128955,
+      "avg_likes": 294642,
+      "avg_comments": 11786,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.847,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.58
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.42
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.14
+          },
+          {
+            "code": "18-24",
+            "weight": 0.5
+          },
+          {
+            "code": "25-34",
+            "weight": 0.26
+          },
+          {
+            "code": "35-44",
+            "weight": 0.07
+          },
+          {
+            "code": "45+",
+            "weight": 0.03
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.38
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.07
+            },
+            {
+              "name": "Canada",
+              "code": "CA",
+              "weight": 0.05
+            },
+            {
+              "name": "Brazil",
+              "code": "BR",
+              "weight": 0.04
+            },
+            {
+              "name": "Australia",
+              "code": "AU",
+              "weight": 0.04
+            }
+          ]
+        }
+      }
+    }
+  }
+}

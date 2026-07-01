@@ -1,0 +1,97 @@
+{
+  "cached": true,
+  "contact": {
+    "showEmail": false,
+    "showPhone": false
+  },
+  "data": {
+    "success": true,
+    "version": "2",
+    "user_profile": {
+      "type": "youtube",
+      "user_id": "UCbCmjCuTUZos6Inko4u57UQ",
+      "username": "checkgate",
+      "handle": "CoComelon",
+      "url": "https://www.youtube.com/channel/UCbCmjCuTUZos6Inko4u57UQ",
+      "picture": "https://yt3.googleusercontent.com/ytc/AIdro_mR-I4TDlJI7Rc2jwF0cZf6uMnzDpkRggMK4zGOi4eOndY=s480-c-k-c0x00ffffff-no-rj",
+      "fullname": "Cocomelon - Nursery Rhymes",
+      "description": "Learning is fun! Cocomelon helps children grow through songs and stories.",
+      "is_verified": false,
+      "is_hidden": false,
+      "followers": 184000000,
+      "posts_count": 1040,
+      "engagements": 124944,
+      "engagement_rate": 0.0006790434782608695,
+      "avg_likes": 102454,
+      "avg_comments": 4098,
+      "top_posts": []
+    },
+    "audience_followers": {
+      "success": true,
+      "data": {
+        "audience_credibility": 0.754,
+        "audience_genders": [
+          {
+            "code": "MALE",
+            "weight": 0.41
+          },
+          {
+            "code": "FEMALE",
+            "weight": 0.59
+          }
+        ],
+        "audience_ages": [
+          {
+            "code": "13-17",
+            "weight": 0.02
+          },
+          {
+            "code": "18-24",
+            "weight": 0.28
+          },
+          {
+            "code": "25-34",
+            "weight": 0.45
+          },
+          {
+            "code": "35-44",
+            "weight": 0.18
+          },
+          {
+            "code": "45+",
+            "weight": 0.07
+          }
+        ],
+        "audience_geo": {
+          "countries": [
+            {
+              "name": "United States",
+              "code": "US",
+              "weight": 0.22
+            },
+            {
+              "name": "United Kingdom",
+              "code": "GB",
+              "weight": 0.08
+            },
+            {
+              "name": "India",
+              "code": "IN",
+              "weight": 0.07
+            },
+            {
+              "name": "Canada",
+              "code": "CA",
+              "weight": 0.05
+            },
+            {
+              "name": "Australia",
+              "code": "AU",
+              "weight": 0.04
+            }
+          ]
+        }
+      }
+    }
+  }
+}

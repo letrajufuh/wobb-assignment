@@ -20,6 +20,7 @@ import type {
 } from "@/types";
 import { formatEngagementRate, formatFollowers } from "@/utils/formatters";
 import { loadProfileByUsername } from "@/utils/profileLoader";
+import { extractProfiles } from "@/utils/dataHelpers";
 
 // ─── Formatters ──────────────────────────────────────────────────────────────
 
@@ -136,29 +137,119 @@ function LoadingSkeleton({ username }: { username: string }) {
   );
 }
 
-function ProfileNotFound({ username }: { username: string }) {
+function ProfileNotFound({ username, platform }: { username: string; platform: Platform }) {
+  // Pull what we know from the search data so the page isn't a dead end
+  const partial = extractProfiles(platform).find(
+    (p) => (p.username ?? p.handle ?? p.user_id) === username
+  );
+
   return (
     <Layout>
-      <Link to="/explore" className="inline-flex items-center gap-1.5 text-xs text-[var(--text)] hover:text-[var(--text-h)] transition-colors mb-8 no-underline">
-        ← Back to search
-      </Link>
-      <div className="max-w-sm text-center mx-auto py-12">
-        <h2 className="text-lg text-[var(--text-h)] mb-2">
-          Full profile not available
-        </h2>
-        <p className="text-sm text-[var(--text)] mb-8">
-          Detailed analytics for <strong>@{username}</strong> haven&apos;t been loaded into
-          the dataset yet.
-        </p>
+      <div className="max-w-3xl mx-auto w-full">
         <Link
           to="/explore"
-          style={{ borderRadius: "64px", fontFamily: "var(--font-disp)", fontSize: "11px", letterSpacing: "-0.02em" }}
-          className="inline-flex px-8 py-3 uppercase bg-[var(--accent)] text-white no-underline hover:bg-black transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs text-[var(--text)] hover:text-[var(--text-h)] transition-colors mb-8 no-underline"
         >
-          Back to search
+          ← Back to search
         </Link>
+
+        {partial ? (
+          <>
+            {/* Show what we have from the search list */}
+            <div className="flex flex-col sm:flex-row gap-8 items-start mb-8">
+              <Avatar
+                src={partial.picture}
+                alt={`${partial.fullname} profile picture`}
+                name={partial.fullname}
+                size="xl"
+              />
+              <div className="flex-1 min-w-0">
+                <h2
+                  className="text-[var(--text-h)] leading-none mb-1"
+                  style={{ fontSize: "clamp(24px, 3vw, 40px)", lineHeight: "0.9" }}
+                >
+                  @{username}
+                </h2>
+                <p className="text-[var(--text)] mb-4">{partial.fullname}</p>
+                <div className="flex gap-6 flex-wrap">
+                  <div>
+                    <p className="text-[10px] uppercase tracking-widest text-[var(--text)] mb-1">Followers</p>
+                    <p className="text-lg font-medium text-[var(--text-h)]">{formatFollowers(partial.followers)}</p>
+                  </div>
+                  {partial.engagement_rate !== undefined && (
+                    <div>
+                      <p className="text-[10px] uppercase tracking-widest text-[var(--text)] mb-1">Engagement</p>
+                      <p className="text-lg font-medium text-[var(--text-h)]">{formatEngagementRate(partial.engagement_rate)}</p>
+                    </div>
+                  )}
+                  {partial.avg_views !== undefined && partial.avg_views > 0 && (
+                    <div>
+                      <p className="text-[10px] uppercase tracking-widest text-[var(--text)] mb-1">Avg Views</p>
+                      <p className="text-lg font-medium text-[var(--text-h)]">{formatFollowers(partial.avg_views)}</p>
+                    </div>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            {/* Notice */}
+            <div
+              className="border border-dashed border-[var(--border)] p-6 text-center"
+              style={{ borderRadius: "40px" }}
+            >
+              <p className="text-sm text-[var(--text-h)] font-medium mb-1">Full analytics not available</p>
+              <p className="text-xs text-[var(--text)]">
+                Detailed stats for @{username} haven&apos;t been loaded into the dataset yet.
+              </p>
+            </div>
+          </>
+        ) : (
+          <div className="py-12 text-center">
+            <p className="text-sm text-[var(--text-h)] font-medium mb-1">Profile not found</p>
+            <p className="text-xs text-[var(--text)] mb-8">We couldn&apos;t find @{username}.</p>
+            <Link
+              to="/explore"
+              style={{ borderRadius: "64px", fontFamily: "var(--font-disp)", fontSize: "11px", letterSpacing: "-0.02em" }}
+              className="inline-flex px-8 py-3 uppercase bg-[var(--accent)] text-white no-underline hover:bg-black transition-colors"
+            >
+              Back to search
+            </Link>
+          </div>
+        )}
       </div>
     </Layout>
+  );
+}
+
+// Bio truncation threshold — bios longer than this get a Show more toggle
+const BIO_LIMIT = 140;
+
+function BioText({ description }: { description?: string }) {
+  const [expanded, setExpanded] = useState(false);
+
+  if (!description) {
+    return (
+      <p className="text-sm text-[var(--text)] mt-3 opacity-40 italic">
+        No bio available.
+      </p>
+    );
+  }
+
+  const isLong = description.length > BIO_LIMIT;
+  const visible = isLong && !expanded ? description.slice(0, BIO_LIMIT).trimEnd() + "…" : description;
+
+  return (
+    <div className="mt-3 max-w-lg">
+      <p className="text-sm text-[var(--text)] leading-relaxed">{visible}</p>
+      {isLong && (
+        <button
+          onClick={() => setExpanded((e) => !e)}
+          className="mt-1 text-xs text-[var(--text-h)] underline hover:opacity-70 transition-opacity"
+        >
+          {expanded ? "Show less" : "Show more"}
+        </button>
+      )}
+    </div>
   );
 }
 
@@ -257,7 +348,7 @@ export function ProfileDetailPage() {
   }
 
   if (isLoading) return <LoadingSkeleton username={username} />;
-  if (!profileData || !user) return <ProfileNotFound username={username} />;
+  if (!profileData || !user) return <ProfileNotFound username={username} platform={platform} />;
 
   const displayId = user.username ?? user.handle ?? username;
 
@@ -334,11 +425,7 @@ export function ProfileDetailPage() {
             </MagneticButton>
           </div>
 
-          {user.description && (
-            <p className="text-sm text-[var(--text)] mt-3 max-w-lg leading-relaxed">
-              {user.description}
-            </p>
-          )}
+          <BioText description={user.description} />
 
           <div className="flex items-center gap-3 mt-4 flex-wrap">
             {user.url && (
