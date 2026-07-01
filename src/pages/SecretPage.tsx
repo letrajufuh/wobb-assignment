@@ -5,19 +5,21 @@ import { useReveal } from "@/hooks/useReveal";
 const QA = [
   {
     q: "What made this feel different from other take-home assignments?",
-    a: "Most take-home tests hand you a broken todo app and call it a challenge. Wobb handed me a broken influencer discovery platform — real-looking data, intentional but non-obvious bugs, and a button that said \"Add to List\" with nothing behind it. It felt like joining a team mid-sprint: figure out what's wrong, then make it yours. That's not a test. That's practice for the actual job.",
+    a: `Most take-home assignments just throw a broken todo app at you and call it a day. Wobb handed me a broken influencer discovery platform with real-looking data, bugs that weren't obvious, and an "Add to List" button that literally did nothing. Felt less like an assignment and more like getting dropped into a team mid-sprint. First fix what's broken, then build on top of it. Way closer to what the actual job feels like.`,
   },
   {
     q: "What specific problem did you enjoy solving the most?",
-    a: "Three YouTube profiles — VladandNiki, Kids Diana Show, Like Nastya — had no username field in the data. The app was silently routing to /profile/undefined and nobody would know unless they clicked those specific cards. Tracing that through the TypeScript types, realising the field was optional in the API but treated as required in the code, building the username ?? handle ?? user_id fallback — that 20-minute debug felt like actual detective work. The other one was generating realistic audience demographics for 24 missing profiles. You can't just make up numbers. Beyoncé's audience looks nothing like T-Series' or Cocomelon's. Getting those right required thinking about who actually watches each creator, not just filling in a template.",
+    a: `Three YouTube profiles — Vlad and Niki, Kids Diana Show, and Like Nastya — had no username field in the data. Every click on those cards quietly routed to /profile/undefined. Easy to miss unless you happened to open those exact profiles. Tracked it down through the TypeScript types, found the API treated username as optional while the app assumed it always existed, then fixed it with a username → handle → user_id fallback. Probably a 20-minute fix, but it felt like proper debugging instead of guessing.
+
+The other task was filling audience demographics for 24 missing profiles. Copy-pasting fake percentages would've been easy, but it would've looked wrong immediately. Beyoncé's audience isn't the same as T-Series', and neither looks like Cocomelon's. Each profile needed demographics that actually matched the creator instead of a generic template.`,
   },
   {
     q: "What would you build next if you had more time?",
-    a: "First, a real API layer — the static JSON is fine for a demo but the shortlist feature we built is step one of a workflow that currently lives in brand teams' spreadsheets. Step two: AI-assisted matching — paste in a brand brief and get ranked creator recommendations with a rationale. Step three: campaign tracking — once you add someone to your list, did they actually post? What was the reach? Was the engagement real? The \"Add to List\" button is the beginning of a workflow, not the end of one.",
+    a: `First, a real API layer — the static JSON is fine for a demo but the shortlist feature we built is step one of a workflow that currently lives in brand teams' spreadsheets. Step two: AI-assisted matching — paste in a brand brief and get ranked creator recommendations with a rationale. Step three: campaign tracking — once you add someone to your list, did they actually post? What was the reach? Was the engagement real? The "Add to List" button is the beginning of a workflow, not the end of one.`,
   },
   {
     q: "What made you want to work at Wobb specifically?",
-    a: "The assignment itself. A company that writes a well-crafted take-home — with realistic data, subtle intentional bugs, and genuine room to redesign rather than just fix — is a company where people think carefully about their work. Most internship tests are checkbox exercises. This one felt like a preview of the actual job. That's rare enough to notice, and rare enough to want to be part of.",
+    a: `The assignment itself. A company that writes a well-crafted take-home — with realistic data, subtle intentional bugs, and genuine room to redesign rather than just fix — is a company where people think carefully about their work. Most internship tests are checkbox exercises. This one felt like a preview of the actual job. That's rare enough to notice, and rare enough to want to be part of.`,
   },
 ];
 
@@ -52,9 +54,13 @@ export function SecretPage() {
               >
                 {item.q}
               </p>
-              <p className="text-[var(--text)] leading-relaxed" style={{ fontSize: "16px" }}>
-                {item.a}
-              </p>
+              <div className="flex flex-col gap-4">
+                {item.a.split("\n\n").map((para, j) => (
+                  <p key={j} className="text-[var(--text)] leading-relaxed" style={{ fontSize: "16px" }}>
+                    {para}
+                  </p>
+                ))}
+              </div>
             </div>
           ))}
         </div>
