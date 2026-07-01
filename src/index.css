@@ -8,7 +8,7 @@
   --border:       #d1d2d2; /* fog — subtle dividers */
   --accent:       #181f1f; /* obsidian ink — primary filled action */
   --accent-bg:    #eaf7f3; /* mint wash — tinted nav/section surface */
-  --iris:         #516fea; /* iris voltage — outlined accent ONLY, never fill */
+  --iris:         #3d56c9; /* iris voltage — outlined accent ONLY, never fill; darkened from #516fea for WCAG AA 4.5:1 on white */
   --ash:          #a3a5a5; /* muted helper text on dark surfaces */
 
   --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;

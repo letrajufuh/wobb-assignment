@@ -1,10 +1,5 @@
 import type { Platform } from "@/types";
-
-const LABEL: Record<Platform, string> = {
-  instagram: "Instagram",
-  youtube: "YouTube",
-  tiktok: "TikTok",
-};
+import { PLATFORM_LABELS } from "@/utils/dataHelpers";
 
 interface PlatformBadgeProps {
   platform: Platform | string;
@@ -12,7 +7,7 @@ interface PlatformBadgeProps {
 }
 
 export function PlatformBadge({ platform, size = "xs" }: PlatformBadgeProps) {
-  const label = LABEL[platform as Platform];
+  const label = PLATFORM_LABELS[platform as Platform];
   if (!label) return null;
   const textSize = size === "xs" ? "text-[10px]" : "text-xs";
 

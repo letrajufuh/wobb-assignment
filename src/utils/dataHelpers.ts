@@ -33,3 +33,9 @@ export function filterProfiles(
 }
 
 export const PLATFORMS: Platform[] = ["instagram", "youtube", "tiktok"];
+
+export const PLATFORM_LABELS: Record<Platform, string> = {
+  instagram: "Instagram",
+  youtube: "YouTube",
+  tiktok: "TikTok",
+};

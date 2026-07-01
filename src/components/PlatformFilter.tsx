@@ -1,12 +1,6 @@
 import type { Platform } from "@/types";
-import { PLATFORMS } from "@/utils/dataHelpers";
+import { PLATFORMS, PLATFORM_LABELS } from "@/utils/dataHelpers";
 import { useStaggerReveal } from "@/hooks/useStaggerReveal";
-
-const LABEL: Record<Platform, string> = {
-  instagram: "Instagram",
-  youtube: "YouTube",
-  tiktok: "TikTok",
-};
 
 interface PlatformFilterProps {
   selected: Platform;
@@ -40,7 +34,7 @@ export function PlatformFilter({
                 type="button"
                 onClick={() => onChange(p)}
                 aria-pressed={isSelected}
-                aria-label={`Filter by ${LABEL[p]}${isSelected ? " (selected)" : ""}`}
+                aria-label={`Filter by ${PLATFORM_LABELS[p]}${isSelected ? " (selected)" : ""}`}
                 style={{ borderRadius: "64px", fontFamily: "var(--font-disp)", fontSize: "11px", letterSpacing: "-0.02em" }}
                 className={`px-6 py-2.5 uppercase border transition-colors duration-150 ${
                   isSelected
@@ -48,7 +42,7 @@ export function PlatformFilter({
                     : "bg-transparent text-[var(--text-h)] border-[var(--text-h)] hover:bg-[var(--accent-bg)]"
                 }`}
               >
-                {LABEL[p]}
+                {PLATFORM_LABELS[p]}
               </button>
             );
           })}

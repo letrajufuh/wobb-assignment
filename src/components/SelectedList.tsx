@@ -12,7 +12,7 @@ const FOCUSABLE = 'button, [href], input, select, textarea, [tabindex]:not([tabi
 function exportCSV(items: ListItem[]) {
   const header = "Username,Full Name,Platform,Followers,Verified";
   const rows = items.map((i) =>
-    [`@${i.username}`, `"${i.fullname}"`, i.platform, i.followers, i.is_verified].join(",")
+    [`@${i.username}`, `"${i.fullname.replace(/"/g, '""')}"`, i.platform, i.followers, i.is_verified].join(",")
   );
   const csv = [header, ...rows].join("\n");
   const url = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));

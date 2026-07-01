@@ -83,7 +83,7 @@ export function ProfileCard({ profile, platform }: ProfileCardProps) {
           className={`px-4 py-2 uppercase border transition-colors duration-150 ${
             inList
               ? "bg-[var(--accent)] text-white border-[var(--accent)]"
-              : "bg-transparent text-[var(--iris)] border-[var(--iris)] hover:bg-[#eef1fd]"
+              : "bg-transparent text-[var(--iris)] border-[var(--iris)] hover:bg-[#e8ecf8]"
           }`}
         >
           {inList ? "✓ Added" : "+ Add"}

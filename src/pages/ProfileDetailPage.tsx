@@ -319,10 +319,13 @@ export function ProfileDetailPage() {
 
   useEffect(() => {
     if (!username) return;
+    let cancelled = false;
     loadProfileByUsername(username).then((data) => {
-      // Only setState inside the async callback — never synchronously in the effect body.
-      setFetchedState({ username, data });
+      // Guard against stale responses from a previous navigation landing
+      // after the component has moved on to a different username.
+      if (!cancelled) setFetchedState({ username, data });
     });
+    return () => { cancelled = true; };
   }, [username]);
 
   useEffect(() => {
@@ -420,7 +423,7 @@ export function ProfileDetailPage() {
                 className={`px-6 py-3 uppercase border transition-colors duration-150 ${
                   inList
                     ? "bg-[var(--accent)] text-white border-[var(--accent)]"
-                    : "bg-transparent text-[var(--iris)] border-[var(--iris)] hover:bg-[#eef1fd]"
+                    : "bg-transparent text-[var(--iris)] border-[var(--iris)] hover:bg-[#e8ecf8]"
                 }`}
               >
                 {inList ? "✓ In My List" : "+ Add to List"}
