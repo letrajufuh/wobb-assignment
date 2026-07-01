@@ -24,16 +24,12 @@ export function filterProfiles(
 ): UserProfileSummary[] {
   if (!query) return profiles;
   return profiles.filter((p) => {
-    const matchUsername = p.username.includes(query);
+    const matchUsername = p.username
+      ? p.username.toLowerCase().includes(query.toLowerCase())
+      : false;
     const matchFullname = p.fullname.toLowerCase().includes(query.toLowerCase());
     return matchUsername || matchFullname;
   });
 }
 
 export const PLATFORMS: Platform[] = ["instagram", "youtube", "tiktok"];
-
-export function getPlatformLabel(platform: Platform): string {
-  if (platform === "instagram") return "Instagram";
-  if (platform === "youtube") return "YouTube";
-  return "TikTok";
-}
