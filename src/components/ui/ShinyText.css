@@ -1,0 +1,20 @@
+.shiny-text {
+  display: inline-block;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.shiny-text--pause-on-hover:hover {
+  animation-play-state: paused;
+}
+
+@keyframes shiny-sweep-ltr {
+  from { background-position: 150% center; }
+  to   { background-position: -50% center; }
+}
+
+@keyframes shiny-sweep-rtl {
+  from { background-position: -50% center; }
+  to   { background-position: 150% center; }
+}

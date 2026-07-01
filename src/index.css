@@ -1,113 +1,178 @@
 @import "tailwindcss";
 
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --text:         #374151; /* graphite — secondary body */
+  --text-h:       #181f1f; /* obsidian ink — primary text/borders */
+  --bg:           #f2f2f2; /* warm light gray — page canvas */
+  --card-bg:      #ffffff; /* paper white — card surfaces, lifts off canvas */
+  --border:       #d1d2d2; /* fog — subtle dividers */
+  --accent:       #181f1f; /* obsidian ink — primary filled action */
+  --accent-bg:    #eaf7f3; /* mint wash — tinted nav/section surface */
+  --iris:         #516fea; /* iris voltage — outlined accent ONLY, never fill */
+  --ash:          #a3a5a5; /* muted helper text on dark surfaces */
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-disp: "Unbounded", ui-sans-serif, system-ui, sans-serif;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
+  --gradient-hero: linear-gradient(
+    135deg,
+    rgb(4, 0, 20) 0%,
+    rgb(20, 0, 80) 25%,
+    rgb(0, 50, 70) 60%,
+    rgb(0, 80, 50) 100%
+  );
+
+  color-scheme: light;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
   color: var(--text);
   background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
 }
 
 body {
   margin: 0;
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+#root {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
 }
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
 p {
   margin: 0;
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+/* Breaks a child out of #root's max-width so full-bleed sections (hero, dark
+   editorial blocks) span the true viewport instead of the 1200px container. */
+.full-bleed {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+/* Native cursor is hidden only once Cursor.tsx actually mounts its own
+   (desktop + no reduced-motion) — see the class toggle in that component. */
+.custom-cursor-active,
+.custom-cursor-active * {
+  cursor: none !important;
+}
+
+/* ── Accessibility: focus-visible ring ──────────────────────────────────────
+   Keyboard users get a clear iris-voltage ring. Mouse clicks suppress it via
+   :focus-visible so the UI stays clean for pointer interactions. */
+:focus-visible {
+  outline: 2px solid var(--iris);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Skip-to-content link — visible on first Tab, hidden otherwise */
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  padding: 10px 24px;
+  background: var(--text-h);
+  color: var(--card-bg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  border-radius: 0 0 8px 8px;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+.skip-link:focus {
+  top: 0;
+  outline: none;
+}
+
+/* ── Heading base: Unbounded (ultra-wide expanded sans) with optical kerning.
+   All display text is uppercase — the expansion does the visual work.
+   Individual instances override size and line-height via inline styles. */
+h1, h2, h3 {
+  font-family: var(--font-disp);
+  font-weight: 800;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* ── Aurora search bar ──────────────────────────────────────────────────────
+   Rotating conic-gradient border on focus using @property for smooth
+   animation. The wrapper is the visual surface; the input is transparent
+   inside it. Falls back to a simple iris glow if @property unsupported. */
+
+@property --search-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes search-rotate {
+  to { --search-angle: 360deg; }
+}
+
+.search-wrapper {
+  position: relative;
+  border-radius: 54px;
+  background: var(--card-bg);
+  isolation: isolate;
+}
+
+.search-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  border-radius: 56px;
+  background: conic-gradient(
+    from var(--search-angle),
+    #516fea 0deg,
+    #818cf8 90deg,
+    #a78bfa 180deg,
+    #38bdf8 270deg,
+    #516fea 360deg
+  );
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.search-wrapper:focus-within::before {
+  opacity: 1;
+  animation: search-rotate 3s linear infinite;
+}
+
+/* Fallback glow for browsers without @property */
+@supports not (animation-timeline: auto) {
+  .search-wrapper:focus-within {
+    box-shadow: 0 0 0 1.5px var(--iris), 0 0 20px rgba(81, 111, 234, 0.2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
