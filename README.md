@@ -1,207 +1,163 @@
 # Influencer Search
 
-A polished influencer discovery tool built as part of the Wobb.ai frontend internship assignment. Search, browse, and shortlist top creators across Instagram, YouTube, and TikTok.
+A polished influencer discovery tool built on the Wobb.ai frontend assignment. Search, filter, and shortlist top creators across Instagram, YouTube, and TikTok.
 
-> **Live demo:** _Add your deployment URL here_
-
----
-
-## Problem Statement
-
-Brand teams need to quickly identify and shortlist influencers across multiple platforms. The starter codebase provided a rough working prototype with intentional bugs, a bare-bones UI, and a stubbed-out "Add to List" feature. The task was to ship a production-quality product from that foundation.
+> **Live demo:** _Add Vercel/Netlify URL here after deployment_
 
 ---
 
-## What Was Built
+## What I Changed
 
-Starting from a broken scaffold, this submission delivers:
+### 1. Bug Fixes
 
-- **Full bug fixes** — all intentional defects in the starter were identified and resolved
-- **Complete UI redesign** — the interface was rebuilt from scratch with a premium, modern aesthetic
-- **Zustand state management** — the list feature uses Zustand with localStorage persistence
-- **Accessible drawer** — the My List panel has a focus trap, ESC-to-close, and `inert` on close
-- **Engagement analytics** — tier badges (high/mid/low), stat grids, audience demographics
-- **Dark mode** — full support via CSS custom properties throughout
-
----
-
-## Features
-
-| Feature | Detail |
-|---|---|
-| Platform tabs | Switch between Instagram, YouTube, TikTok |
-| Live search | Filter by username or full name |
-| Results count | Shows filtered vs. total creators |
-| Profile cards | Avatar, handle, follower count, engagement tier badge, platform badge |
-| Verified badge | Blue checkmark for verified accounts |
-| Profile detail | Stats grid, top posts grid, audience gender/age/country breakdown |
-| Add to List | Toggle from card or profile page; persists across sessions |
-| My List drawer | Slide-over panel with focus trap, ESC close, clear-all |
-| Loading skeleton | Pulse animation while profile data loads |
-| Not-found state | Graceful fallback for unavailable profiles |
-| 404 page | Styled catch-all route |
-| Dark mode | Automatic via `prefers-color-scheme` |
-| Responsive | Fluid layout from 320 px upward |
-
----
-
-## Tech Stack
-
-| Layer | Choice | Reason |
+| Bug | Root Cause | Fix |
 |---|---|---|
-| Framework | React 19 | Latest stable; concurrent features ready |
-| Language | TypeScript ~6.0 strict | `noUnusedLocals`, `noUnusedParameters` enforced |
-| Bundler | Vite 8 | Sub-second HMR; `import.meta.glob` for lazy JSON |
-| Styling | Tailwind CSS v4 | Utility-first; v4 `@import` syntax (no config file needed) |
-| Routing | React Router DOM v7 | File-style routes; `useSearchParams` for platform context |
-| State | Zustand 5 + `persist` | Minimal boilerplate; localStorage sync built-in |
+| 3 YouTube profiles crashed the list | `username` field missing on VladandNiki, KidsDianaShow, LikeNastyaofficial | Made `username` optional in `UserProfileSummary`; added `username ?? handle ?? user_id` fallback chain |
+| Engagement rate showed `0.045` | No formatting applied to raw decimal | Added `formatEngagementRate()` — multiplies by 100, formats to 2 dp |
+| `npm install` failed entirely | `react-beautiful-dnd` required React 16–18; project runs React 19 | Removed (was never imported anywhere) |
+| Post images were blank | `post.image` is `undefined` for most profiles — data only has `thumbnail` | Changed to `post.image ?? post.thumbnail` fallback |
+| "Add to List" was a no-op | Feature stubbed, no implementation | Built full Zustand-backed implementation |
 
----
+### 2. Zustand State Management
 
-## Architecture
-
-```
-src/
-├── App.tsx                   # BrowserRouter + route definitions
-├── index.css                 # CSS custom properties + Tailwind import
-├── main.tsx                  # React 19 createRoot entry
-│
-├── pages/
-│   ├── SearchPage.tsx        # Platform filter + search + profile list
-│   ├── ProfileDetailPage.tsx # Full profile view with audience insights
-│   └── NotFoundPage.tsx      # 404 catch-all
-│
-├── components/
-│   ├── Layout.tsx            # Sticky header + My List button + drawer mount
-│   ├── PlatformFilter.tsx    # Platform tabs + search input
-│   ├── ProfileCard.tsx       # Linked card with Add/Remove toggle
-│   ├── ProfileList.tsx       # List render + empty state
-│   ├── SelectedList.tsx      # Slide-over drawer (focus trap, inert, ESC)
-│   ├── VerifiedBadge.tsx     # Blue checkmark
-│   └── ui/
-│       ├── Avatar.tsx        # Image with initials fallback
-│       ├── PlatformBadge.tsx # Colored platform pill
-│       └── StatCard.tsx      # Label + value display card
-│
-├── store/
-│   └── listStore.ts          # Zustand store (add, remove, hasItem, clear)
-│
-├── utils/
-│   ├── dataHelpers.ts        # extractProfiles, filterProfiles
-│   ├── formatters.ts         # formatFollowers, formatEngagementRate, engagementTier
-│   └── profileLoader.ts      # import.meta.glob lazy profile loader
-│
-├── types/
-│   └── index.ts              # All shared TypeScript interfaces
-│
-└── assets/data/
-    ├── search/               # instagram.json, youtube.json, tiktok.json
-    └── profiles/             # Per-username detail JSONs (lazy-loaded)
-```
-
-**Data flow:** Search JSONs are imported statically at build time and filtered with `useMemo`. Profile detail JSONs are loaded lazily via `import.meta.glob` only when a user navigates to `/profile/:username` — this keeps the initial bundle lean while requiring no network requests at runtime.
-
----
-
-## State Management
-
-Zustand was chosen over React Context for three reasons:
-
-1. **No provider wrapping** — the store is imported directly; `App.tsx` stays clean
-2. **Selector subscriptions** — `useListStore((s) => s.items.length)` only re-renders `Layout` when the count changes, not on every item mutation
-3. **Persistence is one line** — wrapping with `persist` middleware gives localStorage sync with no custom code
-
-The store shape is intentionally minimal:
+Replaced React Context with **Zustand 5 + `persist` middleware**.
 
 ```ts
+// src/store/listStore.ts
 interface ListStore {
   items: ListItem[];
-  addItem: (item: ListItem) => void;
+  addItem: (item: ListItem) => void;   // no-op if user_id already present
   removeItem: (userId: string) => void;
   hasItem: (userId: string) => boolean;
   clearList: () => void;
 }
 ```
 
-Deduplication key is `user_id` (verified consistent across all search and profile JSONs).
+Why Zustand over Context:
+- No provider wrapping — store imported directly anywhere
+- Selector subscriptions prevent unnecessary re-renders (`Layout` only re-renders when count changes, `ProfileCard` only when its own membership changes)
+- `persist` middleware gives localStorage sync in one line
+
+### 3. Add to List Feature
+
+- Toggle from any profile card or the profile detail page
+- Deduplication enforced by `user_id`
+- Slide-over drawer with: focus trap, `inert` on close, ESC to dismiss, physics-based animations
+- Persists across page refresh via localStorage
+
+### 4. UI/UX Redesign
+
+Inspired by the **Ragged Edge** editorial design language.
+
+**Typography:**
+- **Unbounded** (900 weight) — ultra-wide expanded display sans for all headings
+- **DM Sans** — geometric body/UI font for all copy and labels
+- `clamp()` responsive sizing on every heading
+- `0.9` line-height on display text, `-0.03em` tracking
+
+**Color system:**
+- `--text-h: #181f1f` Obsidian Ink (primary)
+- `--bg: #f2f2f2` Warm gray canvas (cards lift off it as white)
+- `--iris: #516fea` Iris Voltage — the **only** chromatic accent, used solely as an outlined border on secondary CTAs
+- Solar Bloom gradient hero (dark navy → violet → teal → emerald)
+
+**Components:**
+- BorderGlow cards — proximity-aware conic-gradient border using CSS `@property`
+- Aurora search bar — rotating gradient border on focus via `@property --search-angle`
+- Galaxy star field — canvas particle system with mouse repulsion
+- Consistent 40px radius on all cards, 64px on all pill buttons
+
+### 5. Route Restructure
+
+| Route | Page |
+|---|---|
+| `/` | Home — gradient hero + Galaxy + Explore CTA |
+| `/about` | About — dark editorial section |
+| `/explore` | Explore — search + filter + creator list |
+| `/profile/:username` | Profile detail (unchanged route) |
+| `*` | 404 page |
+
+### 6. Animation System
+
+- **Lenis** smooth inertia scroll, synced to GSAP ticker
+- **GSAP ScrollTrigger** on every section — stagger reveals, fade + lift
+- **GSAP SplitText** word-mask reveals on all headings
+- **Magnetic buttons** — elastic spring return on all CTAs
+- **Custom cursor** — dot + ring with `mix-blend-mode: difference` (adaptive on light/dark)
+- Continuous idle gradient animation on hero (transform-only)
+- All animations skip under `prefers-reduced-motion: reduce`
+
+### 7. Accessibility (Bonus)
+
+- `:focus-visible` iris-voltage ring on every interactive element
+- Skip-to-content link (visible on first Tab)
+- `aria-live="polite"` on results count — announces filter changes to screen readers
+- `<fieldset>` + `<legend className="sr-only">` on platform filter group
+- `aria-haspopup="dialog"` on My List button
+- `<label htmlFor>` wired to search input `id`
+- `aria-hidden` on decorative SVGs
+- Semantic landmarks: `<header role="banner">`, `<main role="main" id="main-content">`
+- `inert` attribute on closed drawer panel
+
+### 8. Performance
+
+- `useMemo` on profile extraction + filtering
+- `import.meta.glob` for lazy profile JSON — each profile splits into its own async chunk; only loaded on demand
+- Transform/opacity-only GSAP animations (no layout thrashing)
+- Zustand selector subscriptions prevent cross-component re-renders
 
 ---
 
-## Key Technical Decisions
+## Libraries Added
 
-**1. Single state object in ProfileDetailPage to satisfy ESLint hooks rules**
-
-The profile loader is async. Setting `setLoading(false)` and `setData(null)` synchronously at the top of `useEffect` triggers the `react-hooks/set-state-in-effect` lint rule. The fix: a single `fetchedState` object that is only ever written inside the async `.then()` callback. `isLoading` is then derived by comparing the fetched username against the current URL param — no extra state needed.
-
-**2. All hooks before early returns**
-
-`ProfileDetailPage` renders loading skeletons and not-found states via early returns. React's Rules of Hooks require every hook to run on every render. Moving all `useListStore`, `useMemo`, and `useEffect` calls above the early returns — using optional chaining for values that may not exist yet — satisfies the rule without restructuring the component.
-
-**3. `inert` on the closed drawer panel**
-
-`translate-x-full` hides the panel visually but leaves it in the tab order. Adding `inert={!isOpen}` to the panel removes the entire subtree from the accessibility tree and keyboard navigation when closed. This is simpler and more robust than sweeping `tabIndex=-1` across every focusable child, which would need to re-run whenever list items change.
-
-**4. `profileId` fallback chain for YouTube profiles without usernames**
-
-Three YouTube profiles in the dataset have no `username` field. The navigation key uses `username ?? handle ?? user_id`. These profiles navigate to a `ProfileNotFound` state (no detail JSON exists for them) rather than throwing a runtime error.
-
-**5. CSS custom properties for theming**
-
-Every surface uses `--bg`, `--text`, `--text-h`, `--border`, `--accent` variables. Dark mode is a single `@media (prefers-color-scheme: dark)` block in `index.css` that swaps all values — no Tailwind `dark:` class sweeps, no component-level branching.
-
----
-
-## Bug Fixes from Starter
-
-| Bug | Root Cause | Fix |
+| Library | Version | Why |
 |---|---|---|
-| Profiles would not render | `username` missing on 3 YouTube entries | Made `username` optional in type; added `handle ?? user_id` fallback |
-| Engagement rate showed raw decimal | No formatting applied | `formatEngagementRate()` multiplies by 100, formats to 2 dp |
-| Add to List was a no-op | Feature was stubbed | Full Zustand implementation with persistence |
-| `npm install` peer conflict | `react-beautiful-dnd` required React 16–18 | Removed (was never imported); installed Zustand instead |
-| Cards broke in dark mode | `bg-white` hardcoded throughout | Replaced with `bg-[var(--bg)]` everywhere |
+| `zustand` | 5.0.14 | Replaces React Context; built-in persist middleware |
+| `gsap` | 3.15.0 | ScrollTrigger, SplitText, InertiaPlugin (all free in 3.12+), magnetic buttons |
+| `lenis` | 1.3.25 | Smooth inertia scrolling, synced with GSAP ticker |
+
+Google Fonts loaded (no npm package):
+- **Unbounded** 700/800/900 — display headings
+- **DM Sans** 300/400/500 — body copy and UI
 
 ---
 
 ## Setup
 
 ```bash
-# Install dependencies
 npm install
-
-# Start dev server
-npm run dev
-# → http://localhost:5173
-
-# Production build
-npm run build
-
-# Preview production build locally
-npm run preview
-
-# Lint
-npm run lint
+npm run dev        # http://localhost:5173
+npm run build      # production build
+npm run lint       # ESLint (0 errors)
 ```
 
-**Requirements:** Node 18+. No environment variables needed — all data is bundled JSON.
-
----
-
-## Screenshots
-
-> _Add screenshots or a short GIF demo here._
-
-Suggested captures:
-- Search page with results (Instagram tab active)
-- Profile detail page (stats grid + top posts + audience insights)
-- My List drawer open with several influencers selected
-- Dark mode
+Node 18+ required. No environment variables — all data is bundled JSON.
 
 ---
 
 ## Assumptions & Trade-offs
 
-- **No network requests** — all influencer data is static JSON bundled with the app. This is appropriate for the assignment scope; a production version would call a real API.
-- **No pagination** — all results are shown in a single scrollable list. The dataset (30 profiles across 3 platforms) is small enough that this is not a performance concern.
-- **Profile detail available for 5 users only** — the dataset includes detail JSONs for 5 profiles. The remaining 25 show a styled "Profile not available" state rather than an error.
-- **Responsive floor is 320 px** — the layout is fluid down to small phones.
+- **Static data only** — all influencer data is bundled JSON. A production version would call a real API with pagination and live search.
+- **Profile detail for 5 profiles only** — the dataset includes detail JSONs for 5 usernames. The other 25 show a styled "profile not available" state.
+- **No pagination** — 30 profiles across 3 platforms is small enough that a single scrollable list is appropriate.
+- **Image proxy quality** — top post images are served by `imgp.sptds.icu` (a third-party proxy in the data). Image resolution is whatever the proxy cached; we cannot control it.
+- **Font substitutes** — Ragged Edge's proprietary fonts (ABCDiatypeExpanded, Grit) are unavailable; Unbounded and DM Sans are the closest free equivalents with matching editorial character.
+
+---
+
+## Remaining Improvements
+
+- **API integration** — replace static JSON with a real influencer search API; add debounced live search, pagination, and sort
+- **Tests** — pure utility functions (`formatters.ts`, `dataHelpers.ts`) are ideal Vitest unit test targets; component tests via Testing Library
+- **More profile data** — only 5 of 30 profiles have detail JSONs; the rest hit the "not available" fallback
+- **Route-level page transitions** — current setup has reveal-on-mount; true crossfade between routes needs exit animation coordination (React Router v7 doesn't provide this natively)
+
+---
+
+## Build
+
+```
+npm run build → 144 kB gzipped (main chunk)
+npm run lint  → 0 errors
+tsc --strict  → 0 errors
+```
