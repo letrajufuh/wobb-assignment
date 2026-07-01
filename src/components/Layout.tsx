@@ -80,6 +80,18 @@ export function Layout({ children }: LayoutProps) {
       </main>
 
       <SelectedList isOpen={listOpen} onClose={() => setListOpen(false)} />
+
+      {/* Easter egg — fixed bottom-left, hidden from nav */}
+      {location.pathname !== "/secret" && (
+        <Link
+          to="/secret"
+          aria-label="Secret page"
+          style={{ borderRadius: "64px", fontFamily: "var(--font-disp)", fontSize: "9px", letterSpacing: "0em" }}
+          className="fixed bottom-6 left-6 z-40 px-4 py-2 uppercase border border-[var(--border)] text-[var(--text)] bg-[var(--bg)] hover:border-[var(--iris)] hover:text-[var(--iris)] transition-colors duration-200 no-underline opacity-50 hover:opacity-100"
+        >
+          Do not click me
+        </Link>
+      )}
     </>
   );
 }

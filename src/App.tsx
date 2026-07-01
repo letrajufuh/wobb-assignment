@@ -5,6 +5,7 @@ import { AboutPage } from "@/pages/AboutPage";
 import { ExplorePage } from "@/pages/ExplorePage";
 import { ProfileDetailPage } from "@/pages/ProfileDetailPage";
 import { NotFoundPage } from "@/pages/NotFoundPage";
+import { SecretPage } from "@/pages/SecretPage";
 import { Cursor } from "@/components/Cursor";
 import { useSmoothScroll } from "@/hooks/useSmoothScroll";
 
@@ -32,6 +33,7 @@ function App() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/explore" element={<ExplorePage />} />
         <Route path="/profile/:username" element={<ProfileDetailPage />} />
+        <Route path="/secret" element={<SecretPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </BrowserRouter>
